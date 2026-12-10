@@ -1,18 +1,18 @@
 {
   "run": {
-    "started": "2026-12-03T12:41:03+00:00",
-    "finished": "2026-12-03T12:48:47+00:00",
-    "next": "2026-12-09T10:17:00+00:00"
+    "started": "2026-12-10T00:57:47+00:00",
+    "finished": "2026-12-10T01:07:55+00:00",
+    "next": "2026-12-16T10:17:00+00:00"
   },
   "totals": {
-    "events": 773,
+    "events": 763,
     "venues": 23
   },
   "haiku": {
     "model": "claude-haiku-5-5",
     "input_tokens": 2646,
-    "output_tokens": 1911,
-    "dollars": 0.00122
+    "output_tokens": 1553,
+    "dollars": 0.00104
   },
   "venues": [
     {
@@ -20,30 +20,30 @@
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 54,
+      "events": 59,
       "through": "2027-06-03",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:03+00:00"
+      "last_success": "2026-12-10T00:57:47+00:00"
     },
     {
       "name": "Echoplex",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 26,
+      "events": 28,
       "through": "2027-05-21",
-      "with_time": 0.96,
-      "last_success": "2026-12-03T12:41:06+00:00"
+      "with_time": 0.93,
+      "last_success": "2026-12-10T00:57:50+00:00"
     },
     {
       "name": "The Belasco",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "partial",
-      "events": 30,
+      "events": 35,
       "through": "2027-05-21",
       "with_time": 0.97,
-      "last_success": "2026-12-03T12:41:10+00:00",
+      "last_success": "2026-12-10T00:57:54+00:00",
       "note": "The venue's /shows page could not be read, so nights sold outside Ticketmaster are missing."
     },
     {
@@ -51,130 +51,130 @@
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 86,
+      "events": 85,
       "through": "2027-11-10",
       "with_time": 0.99,
-      "last_success": "2026-12-03T12:41:13+00:00"
+      "last_success": "2026-12-10T00:57:56+00:00"
     },
     {
       "name": "Hollywood Palladium",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 46,
-      "through": "2027-05-23",
-      "with_time": 0.59,
-      "last_success": "2026-12-03T12:41:15+00:00"
+      "events": 50,
+      "through": "2027-05-27",
+      "with_time": 0.54,
+      "last_success": "2026-12-10T00:57:59+00:00"
     },
     {
       "name": "The Bellwether",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 37,
-      "through": "2027-05-13",
-      "with_time": 0.92,
-      "last_success": "2026-12-03T12:41:19+00:00"
+      "events": 35,
+      "through": "2027-06-12",
+      "with_time": 0.94,
+      "last_success": "2026-12-10T00:58:03+00:00"
     },
     {
       "name": "Teragram Ballroom",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 46,
+      "events": 47,
       "through": "2027-09-10",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:22+00:00"
+      "last_success": "2026-12-10T00:58:05+00:00"
     },
     {
       "name": "The Regent",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 41,
+      "events": 45,
       "through": "2027-09-09",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:24+00:00"
+      "last_success": "2026-12-10T00:58:08+00:00"
     },
     {
       "name": "Greek Theatre",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 10,
+      "events": 12,
       "through": "2027-10-24",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:26+00:00"
+      "last_success": "2026-12-10T00:58:10+00:00"
     },
     {
       "name": "The Fonda",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 21,
-      "through": "2027-05-16",
+      "events": 19,
+      "through": "2027-05-20",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:29+00:00"
+      "last_success": "2026-12-10T00:58:12+00:00"
     },
     {
       "name": "The Roxy",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 38,
+      "events": 33,
       "through": "2027-05-20",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:31+00:00"
+      "last_success": "2026-12-10T00:58:14+00:00"
     },
     {
       "name": "Troubadour",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 31,
+      "events": 30,
       "through": "2027-05-20",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:33+00:00"
+      "last_success": "2026-12-10T00:58:16+00:00"
     },
     {
       "name": "Hollywood Bowl",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 7,
+      "events": 8,
       "through": "2027-08-25",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:35+00:00"
+      "last_success": "2026-12-10T00:58:19+00:00"
     },
     {
       "name": "The Moroccan Lounge",
       "method": "ticketmaster",
       "source": "Ticketmaster",
       "status": "ok",
-      "events": 49,
+      "events": 53,
       "through": "2027-05-01",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:38+00:00"
+      "last_success": "2026-12-10T00:58:21+00:00"
     },
     {
       "name": "Lodge Room",
       "method": "tessera",
       "source": "Tessera feed",
       "status": "ok",
-      "events": 82,
+      "events": 85,
       "through": "2027-06-17",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:45+00:00"
+      "last_success": "2026-12-10T00:58:28+00:00"
     },
     {
       "name": "The Vermont",
       "method": "tribe_events",
       "source": "Events Calendar API",
       "status": "ok",
-      "events": 10,
-      "through": "2027-02-25",
+      "events": 17,
+      "through": "2027-04-09",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:47+00:00"
+      "last_success": "2026-12-10T00:58:32+00:00"
     },
     {
       "name": "Zebulon",
@@ -182,43 +182,40 @@
       "source": "DICE",
       "status": "partial",
       "events": 30,
-      "through": "2026-12-31",
+      "through": "2027-01-06",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:49+00:00",
-      "note": "DICE shows only the next 36 shows."
+      "last_success": "2026-12-10T00:58:34+00:00",
+      "note": "DICE shows only the next 30 shows."
     },
     {
       "name": "The Paramount",
       "method": "dice_venue",
       "source": "DICE",
-      "status": "partial",
-      "events": 7,
+      "status": "ok",
+      "events": 5,
       "through": "2027-04-08",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:51+00:00",
-      "note": "DICE shows only the next 13 shows."
+      "last_success": "2026-12-10T00:58:36+00:00"
     },
     {
       "name": "The Glass House",
       "method": "dice_venue",
       "source": "DICE",
-      "status": "partial",
-      "events": 23,
+      "status": "ok",
+      "events": 22,
       "through": "2027-04-24",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:54+00:00",
-      "note": "DICE shows only the next 29 shows."
+      "last_success": "2026-12-10T00:58:38+00:00"
     },
     {
       "name": "Gold-Diggers",
       "method": "dice_venue",
       "source": "DICE",
-      "status": "partial",
-      "events": 30,
+      "status": "ok",
+      "events": 6,
       "through": "2027-04-03",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:56+00:00",
-      "note": "DICE shows only the next 36 shows."
+      "last_success": "2026-12-10T00:58:40+00:00"
     },
     {
       "name": "El Cid",
@@ -226,30 +223,29 @@
       "source": "DICE",
       "status": "partial",
       "events": 30,
-      "through": "2027-01-14",
+      "through": "2027-01-21",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:41:59+00:00",
-      "note": "DICE shows only the next 36 shows."
+      "last_success": "2026-12-10T00:58:42+00:00",
+      "note": "DICE shows only the next 30 shows."
     },
     {
       "name": "Permanent Records Roadhouse",
       "method": "permanent_records",
       "source": "venue site",
       "status": "ok",
-      "events": 35,
+      "events": 29,
       "through": "2027-08-19",
       "with_time": 1.0,
-      "last_success": "2026-12-03T12:42:01+00:00"
+      "last_success": "2026-12-10T00:58:44+00:00"
     },
     {
       "name": "Monty Bar",
       "method": "monty_flyer",
       "source": "flyer + Haiku",
-      "status": "ok",
-      "events": 4,
-      "through": "2026-12-06",
-      "with_time": 1.0,
-      "last_success": "2026-12-03T12:42:14+00:00"
+      "status": "failed",
+      "events": 0,
+      "last_success": "2026-12-03T12:42:14+00:00",
+      "note": "ValueError: The flyer on the site is for a past week. This week's flyer may not be up yet."
     }
   ]
 }
