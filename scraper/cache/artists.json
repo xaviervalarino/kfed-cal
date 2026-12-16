@@ -5,6 +5,22 @@
   "\"Weird Al\" Yankovic": {
     "checked": "2026-10-31"
   },
+  "100 Flowers": {
+    "checked": "2026-12-16"
+  },
+  "14KT": {
+    "about": "Person from United States, born 1980.",
+    "about_source": "https://musicbrainz.org/artist/4cc6187d-ea7c-4b60-adfa-7cbe83d468b4",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/214280593",
+      "homepage": "http://i4kt.com/",
+      "soundcloud": "https://soundcloud.com/14kt",
+      "spotify": "https://open.spotify.com/artist/5S8L0diSZfnelH2OH2VVIf",
+      "youtube": "https://www.youtube.com/user/i4KT"
+    },
+    "mbid": "4cc6187d-ea7c-4b60-adfa-7cbe83d468b4"
+  },
   "156/Silence": {
     "about": "156/Silence is an American metalcore band from Pittsburgh founded in 2015.",
     "about_source": "https://en.wikipedia.org/wiki/156%2FSilence",
@@ -24,6 +40,9 @@
   },
   "2 Day Pass": {
     "checked": "2026-10-31"
+  },
+  "2-Day Bundle Pass": {
+    "checked": "2026-12-16"
   },
   "20 Years of Nekrogoblikon": {
     "checked": "2026-10-31"
@@ -49,6 +68,9 @@
   },
   "2026 tripleS world tour [ANDLESS] in NA": {
     "checked": "2026-10-31"
+  },
+  "24/7 vol xvii": {
+    "checked": "2026-12-16"
   },
   "2DEAD BOYZ & The Underachievers": {
     "checked": "2026-10-31"
@@ -110,6 +132,9 @@
   "50 First Jokes LA 2026": {
     "checked": "2026-12-10"
   },
+  "50 First Jokes LA 2027": {
+    "checked": "2026-12-16"
+  },
   "8TURN TRACE": {
     "checked": "2026-10-31"
   },
@@ -162,6 +187,9 @@
       "youtube": "https://www.youtube.com/channel/UCybOFgMhkwl8zSvEQgutAEw"
     },
     "mbid": "8d79e950-1333-4a32-9fc1-af53d421abc4"
+  },
+  "A Tribute to David Berman": {
+    "checked": "2026-12-16"
   },
   "A VERY MAJESTIC SHOW:NOA JAMES & FRIENDS Celebration & Toy Drive": {
     "checked": "2026-10-31"
@@ -311,11 +339,26 @@
     },
     "mbid": "af4dbc51-3262-49b6-afe3-87bca818c2d1"
   },
+  "Aaron Paris": {
+    "about": "Person from Canada.",
+    "about_source": "https://musicbrainz.org/artist/f8f36f97-8e78-4afc-ae99-6a9ae733276d",
+    "checked": "2026-12-16",
+    "links": {
+      "homepage": "https://aaronparis.com/",
+      "instagram": "https://www.instagram.com/aaronxparis/",
+      "spotify": "https://open.spotify.com/artist/71zpxFNyq4h7rNXjpl9eJi",
+      "youtube": "https://www.youtube.com/channel/UCdJrpiDenYISdSvzPc36tQA"
+    },
+    "mbid": "f8f36f97-8e78-4afc-ae99-6a9ae733276d"
+  },
   "Abigail Rose": {
     "checked": "2026-11-18"
   },
   "Aborted": {
     "checked": "2026-10-31"
+  },
+  "Absolutely": {
+    "checked": "2026-12-16"
   },
   "Acts of Service Sounds": {
     "checked": "2026-11-04"
@@ -334,6 +377,12 @@
       "youtube": "https://www.youtube.com/channel/UC8FHm2eislZk3NJs81BJrEA"
     },
     "mbid": "5b7187c7-08bf-49d6-af08-ad1e7d58c825"
+  },
+  "Afro Bowie": {
+    "about": "Formed 2021.",
+    "about_source": "https://musicbrainz.org/artist/54cbd60b-3cb2-4d33-bab4-7d5e8e486876",
+    "checked": "2026-12-16",
+    "mbid": "54cbd60b-3cb2-4d33-bab4-7d5e8e486876"
   },
   "AfroBowie": {
     "checked": "2026-11-18"
@@ -655,6 +704,9 @@
     },
     "mbid": "0843b9d2-da32-406b-8c31-2ac4a18e42a8"
   },
+  "Anthony Anzaldo of Ceremony": {
+    "checked": "2026-12-16"
+  },
   "Anthony Green": {
     "about": "Anthony Green is an American singer from Doylestown, Pennsylvania. He is currently the lead singer of Circa Survive, the Sound of Animals Fighting, and L.S.",
     "about_source": "https://en.wikipedia.org/wiki/Anthony_Green_(musician)",
@@ -705,6 +757,18 @@
   "Ariana Giokaris": {
     "checked": "2026-11-11"
   },
+  "Arm's Length": {
+    "about": "Arm's Length is a Canadian emo band from Quinte West, Ontario.",
+    "about_source": "https://en.wikipedia.org/wiki/Arm's_Length",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/ca/artist/1474016594",
+      "bandcamp": "https://armslengthontario.bandcamp.com/",
+      "instagram": "https://www.instagram.com/armslengthblues/",
+      "spotify": "https://open.spotify.com/artist/1KXSj6uiC8Wtl2wCckVmAD"
+    },
+    "mbid": "2b1e0708-7317-4b09-b6a2-6dc6cb9c0479"
+  },
   "Armand Hammer": {
     "about": "Armand Hammer is an American hip hop duo from New York City consisting of Billy Woods and Elucid.",
     "about_source": "https://en.wikipedia.org/wiki/Armand_Hammer_(group)",
@@ -754,6 +818,13 @@
       "spotify": "https://open.spotify.com/artist/7eJA8CZoXCETi9axIfBFGT"
     },
     "mbid": "d570eb4d-557b-41c2-9753-bd4cd08defe7"
+  },
+  "Ash": {
+    "checked": "2026-12-16",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4RxOcYere2aEs5vqCYxexW"
+    },
+    "mbid": "f3a54ed7-1944-44c1-b374-498f24a10cdc"
   },
   "Ashe": {
     "about": "Ashlyn Rae \"Ashe\" Willson is an American singer-songwriter. She is known for her 2019 single \"Moral of the Story\", which was featured in the Netflix film To All the Boys: P.S.",
@@ -903,6 +974,9 @@
   },
   "BORGORE & Friends": {
     "checked": "2026-10-31"
+  },
+  "BReal": {
+    "checked": "2026-12-16"
   },
   "BZY": {
     "checked": "2026-10-31"
@@ -1255,6 +1329,9 @@
   "Ben Folds Five On Tour": {
     "checked": "2026-11-25"
   },
+  "Ben Newman of DIIV": {
+    "checked": "2026-12-16"
+  },
   "Ben Quad": {
     "about": "Ben Quad is an American emo band from Oklahoma City. Formed in 2018, they released their debut album I'm Scared That's All There Is in 2022.",
     "about_source": "https://en.wikipedia.org/wiki/Ben_Quad",
@@ -1377,6 +1454,9 @@
   },
   "Blackout Britney Party": {
     "checked": "2026-11-11"
+  },
+  "Blksmiith (DJ Set) in Los Angeles": {
+    "checked": "2026-12-16"
   },
   "Blond In Car": {
     "about": "From United States.",
@@ -1820,6 +1900,9 @@
   "CLOSED Tonight": {
     "checked": "2026-12-10"
   },
+  "CLUB DISINTEGRATION": {
+    "checked": "2026-12-16"
+  },
   "CLUTCH": {
     "about": "Group from Italy.",
     "about_source": "https://musicbrainz.org/artist/d6b563a2-3b19-44ce-aa6e-42a5571c8067",
@@ -1898,6 +1981,9 @@
   "California Dream On": {
     "checked": "2026-10-31"
   },
+  "Call The Sitter!": {
+    "checked": "2026-12-16"
+  },
   "Camel Power Club": {
     "about": "Group from France, formed 2014.",
     "about_source": "https://musicbrainz.org/artist/50ff982e-6da3-4116-b648-166a87c302bd",
@@ -1921,6 +2007,16 @@
       "spotify": "https://open.spotify.com/artist/6LnftpH4LWfg6QChPT8ekH"
     },
     "mbid": "467fa60c-33f6-469d-b175-7aeafef05d28"
+  },
+  "Carmen Christopher": {
+    "checked": "2026-12-16",
+    "mbid": "ad6bee98-0943-4b46-8122-53e1bab7e96b"
+  },
+  "Carnifex": {
+    "about": "Group from Estonia, formed 1993.",
+    "about_source": "https://musicbrainz.org/artist/aee6073b-a955-402c-b650-0b63e1b6ed04",
+    "checked": "2026-12-16",
+    "mbid": "aee6073b-a955-402c-b650-0b63e1b6ed04"
   },
   "Carpenter Brut": {
     "about": "Franck Hueso, better known by his stage name Carpenter Brut, is a French darksynth musician from Poitiers, France. He first released three EPs, EP I (2012), EP II (2013) and EP III (2015), which were later released together as his debut album Trilogy (2015).",
@@ -1978,6 +2074,15 @@
   },
   "Chaffey College Choir": {
     "checked": "2026-10-31"
+  },
+  "Chain Whip": {
+    "about": "Group from Canada.",
+    "about_source": "https://musicbrainz.org/artist/a9efd7bd-7d9a-4e21-94a1-02f3854fab1b",
+    "checked": "2026-12-16",
+    "links": {
+      "bandcamp": "https://chainwhip.bandcamp.com/"
+    },
+    "mbid": "a9efd7bd-7d9a-4e21-94a1-02f3854fab1b"
   },
   "Chameleons": {
     "checked": "2026-10-31"
@@ -2340,6 +2445,16 @@
   "Cool Heat, BOYO, Trit 95, Sunder": {
     "checked": "2026-11-02"
   },
+  "Corey Glover": {
+    "about": "Corey Cornell James Glover is an American singer, songwriter, and actor. He is the lead vocalist of the rock band Living Colour and has toured as the vocalist for the funk band Galactic.",
+    "about_source": "https://en.wikipedia.org/wiki/Corey_Glover",
+    "checked": "2026-12-16",
+    "links": {
+      "homepage": "http://www.corey-glover.com/",
+      "spotify": "https://open.spotify.com/artist/1q43UYqmrt3prvsBUfuRdr"
+    },
+    "mbid": "abb02816-9228-465c-a354-58418fb3b503"
+  },
   "Corridos Ketamina": {
     "about": "Group.",
     "about_source": "https://musicbrainz.org/artist/b5d9450b-6152-44a3-8833-c9b0668f4522",
@@ -2503,6 +2618,12 @@
       "soundcloud": "https://soundcloud.com/tyler-nicole-boudreaux"
     },
     "mbid": "5c247fc9-b25a-4b8c-a684-8696fc5b801c"
+  },
+  "DJ Borhan, Sahab Habibi & Heliyom": {
+    "checked": "2026-12-16"
+  },
+  "DJ Carlos Rossi": {
+    "checked": "2026-12-16"
   },
   "DJ Danny Darko": {
     "checked": "2026-11-11"
@@ -2745,8 +2866,23 @@
   "David Cross": {
     "checked": "2026-10-31"
   },
+  "David J": {
+    "about": "David John Haskins, professionally known as David J, is a British alternative rock musician, producer, and writer. He is the bassist for the gothic rock band Bauhaus and for Love and Rockets.",
+    "about_source": "https://en.wikipedia.org/wiki/David_J",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/1111045758",
+      "homepage": "http://davidjonline.com/",
+      "spotify": "https://open.spotify.com/artist/2EftfRcBC3whzGDBGOwIVG",
+      "youtube": "https://music.youtube.com/channel/UCIChz0WJADeu5U4pShKHKgw"
+    },
+    "mbid": "41225e9f-3b4c-4287-a778-165c65f04be9"
+  },
   "David J (DJ)": {
     "checked": "2026-10-31"
+  },
+  "David Kushner World Tour": {
+    "checked": "2026-12-16"
   },
   "David Wain & members of Middle Aged Dad Jam Band": {
     "checked": "2026-10-31"
@@ -2850,6 +2986,15 @@
   },
   "Def Leppard and Goo Goo Dolls": {
     "checked": "2026-10-31"
+  },
+  "Dei V": {
+    "about": "David Gerardo Rivera Juarbe, known professionally as Dei V, is a Puerto Rican rapper, singer and songwriter. Dei V's recording debut was in 2021 with his EP Yin Yang.",
+    "about_source": "https://en.wikipedia.org/wiki/Dei_V",
+    "checked": "2026-12-16",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2YRyPiW98bpkARAS4B3OQP"
+    },
+    "mbid": "b9de03fa-04ac-4249-8481-badfd26b9190"
   },
   "Deleasa": {
     "about": "Person.",
@@ -2962,6 +3107,9 @@
   "Devyn Crimson": {
     "checked": "2026-11-11"
   },
+  "Dilla Fest 2027": {
+    "checked": "2026-12-16"
+  },
   "Dillom": {
     "about": "Dylan León Masa, known professionally as Dillom, is an Argentine music artist. Based in Buenos Aires, he rose to fame in 2018 with the self-produced track \"Dripping\".",
     "about_source": "https://en.wikipedia.org/wiki/Dillom",
@@ -2982,6 +3130,9 @@
       "bandcamp": "https://dinogala.bandcamp.com/"
     },
     "mbid": "bbe8402c-07a9-4ac6-aa31-ae6c9c413edf"
+  },
+  "Dirty Art Club in LA with Chameleon Street": {
+    "checked": "2026-12-16"
   },
   "Dirty Birdy": {
     "about": "Person from California.",
@@ -3204,6 +3355,9 @@
       "youtube": "https://www.youtube.com/channel/UCL92odDStUfSj4pavK6gMpg"
     },
     "mbid": "9b8a161e-b82a-4183-ba0e-53996c894ea3"
+  },
+  "Drippin So Pretty “Funeral” Album Release Show": {
+    "checked": "2026-12-16"
   },
   "Dripping So Pretty “Funeral” Album Release Show": {
     "checked": "2026-12-03"
@@ -3499,6 +3653,15 @@
     },
     "mbid": "f034694d-75d2-4b29-a277-880f4b988aa4"
   },
+  "Emily Rose and the Rounders": {
+    "about": "Group.",
+    "about_source": "https://musicbrainz.org/artist/f034694d-75d2-4b29-a277-880f4b988aa4",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/gb/artist/1607832625"
+    },
+    "mbid": "f034694d-75d2-4b29-a277-880f4b988aa4"
+  },
   "Emma Andersen": {
     "about": "Person.",
     "about_source": "https://musicbrainz.org/artist/b923b780-e3e6-4725-adea-d778fcc3a4f9",
@@ -3525,6 +3688,16 @@
       "youtube": "https://www.youtube.com/@emokidsofficial"
     },
     "mbid": "e64b9893-a9fe-47eb-ab0e-d698002b70a8"
+  },
+  "Emo Night Brooklyn": {
+    "about": "Group from New York, formed 2015.",
+    "about_source": "https://musicbrainz.org/artist/a384b738-ff9b-4f73-8e24-0134024f1344",
+    "checked": "2026-12-16",
+    "links": {
+      "homepage": "http://emonightbk.com/",
+      "spotify": "https://open.spotify.com/artist/57Ssjwp93IK7DekBrNHvtQ"
+    },
+    "mbid": "a384b738-ff9b-4f73-8e24-0134024f1344"
   },
   "Empress Of": {
     "about": "Lorely Rodriguez, known professionally as Empress Of, is a Honduran-American singer, songwriter, musician, and record producer based in Los Angeles, California.",
@@ -3780,6 +3953,9 @@
   "Finch \"What It Is To Burn 25th\"": {
     "checked": "2026-12-03"
   },
+  "Fine Print LIVE at The Troubadour (Los Angeles)": {
+    "checked": "2026-12-16"
+  },
   "Fink": {
     "checked": "2026-10-31"
   },
@@ -3879,6 +4055,21 @@
   },
   "Flula Borg and Trey Magnifique's Old-Fashioned Smooth Jazz German Holiday Spectacular": {
     "checked": "2026-11-11"
+  },
+  "Flyleaf": {
+    "about": "Flyleaf is an American rock band formed in Belton, Texas, in 2002. The band has charted on mainstream rock, Christian pop, and Christian rock charts.",
+    "about_source": "https://en.wikipedia.org/wiki/Flyleaf_(band)",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/27653104",
+      "homepage": "http://www.flyleafmusic.com/",
+      "instagram": "https://www.instagram.com/flyleafmusic/",
+      "qobuz": "https://open.qobuz.com/artist/161732",
+      "soundcloud": "https://soundcloud.com/flyleafmusic",
+      "spotify": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60",
+      "youtube": "https://www.youtube.com/channel/UCihz0afZtl5Zqr-QecSaNuw"
+    },
+    "mbid": "9011971a-df29-4b57-8889-2e5e9a645cbe"
   },
   "Flyleaf with Lacey Sturm": {
     "checked": "2026-12-10"
@@ -4080,6 +4271,9 @@
   },
   "Funky Sole!": {
     "checked": "2026-11-11"
+  },
+  "Funny Car": {
+    "checked": "2026-12-16"
   },
   "Fury": {
     "checked": "2026-11-11"
@@ -4725,6 +4919,9 @@
   "Henge": {
     "checked": "2026-10-31"
   },
+  "Henny Fay of Corridos Ketamina": {
+    "checked": "2026-12-16"
+  },
   "Henry Hall": {
     "checked": "2026-10-31"
   },
@@ -4901,6 +5098,9 @@
       "youtube": "https://www.youtube.com/channel/UCxx-XxsZxqamoyhO0ZPtHTg"
     },
     "mbid": "6efe2782-6926-41f6-b246-bdd60f997b8b"
+  },
+  "Hosted by OKIllDoIt": {
+    "checked": "2026-12-16"
   },
   "Hot Dog Sundays": {
     "checked": "2026-10-31"
@@ -5438,6 +5638,12 @@
   "Jiji's Jazz Club Presents Winter Formal Ft. Ressonnance": {
     "checked": "2026-12-10"
   },
+  "Jillesque": {
+    "about": "Person.",
+    "about_source": "https://musicbrainz.org/artist/8d7fd31e-7a6b-4103-80e8-8dd1ce46e85f",
+    "checked": "2026-12-16",
+    "mbid": "8d7fd31e-7a6b-4103-80e8-8dd1ce46e85f"
+  },
   "Jim White": {
     "checked": "2026-11-25"
   },
@@ -5873,6 +6079,16 @@
     },
     "mbid": "bd62c362-94f2-4436-bcd8-64920f27f45e"
   },
+  "Killah Priest": {
+    "about": "Walter Reed, better known by his stage name Killah Priest, is an American rapper, a member of Sunz of Man, and a Wu-Tang Clan affiliate who was born and raised in Brooklyn, New York. He is known for his intensely spiritual lyrics, containing religious references and metaphors.",
+    "about_source": "https://en.wikipedia.org/wiki/Killah_Priest",
+    "checked": "2026-12-16",
+    "links": {
+      "homepage": "http://www.killahpriest.com/",
+      "spotify": "https://open.spotify.com/artist/0JYmatsiEQMn2v5KchV8u2"
+    },
+    "mbid": "c9faa478-2a02-4c34-bede-1d20d717f8dc"
+  },
   "Killing Time": {
     "checked": "2026-10-31"
   },
@@ -6010,6 +6226,22 @@
     },
     "mbid": "b9f0a52f-7e90-442b-844e-6d8d8ad0a882"
   },
+  "Korpiklaani": {
+    "about": "Group from Finland, formed 2003.",
+    "about_source": "https://musicbrainz.org/artist/50eec634-7c42-41ee-9b1f-b41d9ca28b26",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/fi/artist/id35939436",
+      "bandcamp": "https://korpiklaani.bandcamp.com/",
+      "homepage": "https://www.korpiklaani.com/",
+      "instagram": "https://www.instagram.com/official_korpiklaani/",
+      "qobuz": "https://open.qobuz.com/artist/551522",
+      "soundcloud": "https://soundcloud.com/korpiklaani",
+      "spotify": "https://open.spotify.com/artist/521Yl3LUvD7G9dMRO4fpCy",
+      "youtube": "https://www.youtube.com/user/korpiklaani"
+    },
+    "mbid": "50eec634-7c42-41ee-9b1f-b41d9ca28b26"
+  },
   "Koyo": {
     "checked": "2026-10-31"
   },
@@ -6135,6 +6367,19 @@
     },
     "mbid": "43b896c5-5652-4b04-bde1-2e4224bc99b3"
   },
+  "LOS AUTÉNTICOS DECADENTES": {
+    "about": "Los Auténticos Decadentes is an Argentine band that mixes ska with Latin America rhythms. The band was formed around the year 1986 by Cucho and Nito, who invited Gastón to join them.",
+    "about_source": "https://en.wikipedia.org/wiki/Los_Aut%C3%A9nticos_Decadentes",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/ar/artist/id180334665",
+      "homepage": "https://www.losautenticosdecadentes.com.ar/",
+      "instagram": "https://www.instagram.com/autenticosdecadentes/",
+      "spotify": "https://open.spotify.com/artist/3HrbmsYpKjWH1lzhad7alj",
+      "youtube": "https://www.youtube.com/channel/UCOFm_j0F5igEmydrjg1mMHw"
+    },
+    "mbid": "2d6d27d3-b18b-4436-b174-b155ca917ab6"
+  },
   "LOVE": {
     "about": "Love is an American rock band formed in Los Angeles in 1965. Led by Arthur Lee, the band's primary songwriter, they were one of the first racially diverse American rock bands.",
     "about_source": "https://en.wikipedia.org/wiki/Love_(band)",
@@ -6201,6 +6446,20 @@
   },
   "Lace": {
     "checked": "2026-10-31"
+  },
+  "Lacey Sturm": {
+    "about": "Lacey Nicole Sturm is an American singer, best known as the lead vocalist of the alternative rock band Flyleaf. In February 2016, Sturm became the first solo female artist to top the Billboard Hard Rock Albums chart with her debut release Life Screams.",
+    "about_source": "https://en.wikipedia.org/wiki/Lacey_Sturm",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id404046591",
+      "homepage": "http://www.laceysturm.com/",
+      "instagram": "https://www.instagram.com/ilovejoshsturm/",
+      "qobuz": "https://www.qobuz.com/gb-en/interpreter/lacey-nicole-mosley/1105062",
+      "spotify": "https://open.spotify.com/artist/09LCTrVGnMsGbxexUFJoap",
+      "youtube": "https://www.youtube.com/channel/UCFtQ1fkGtaLcVgjSxWfCV7Q"
+    },
+    "mbid": "9d2bd333-ac4d-4271-a41e-a8d805674c4a"
   },
   "Lackey": {
     "checked": "2026-10-31"
@@ -6306,6 +6565,22 @@
     },
     "mbid": "4006c69a-c50f-483a-bd1f-4f55e32ea7c9"
   },
+  "Left To Suffer": {
+    "about": "Left to Suffer is an American nu deathcore band formed in Atlanta, Georgia in 2019. The band consists of vocalist Taylor Barber, bassist Michael Guglielmi, guitarists Peter Higgs and Jacob Gordon, and drummer Zach Allard.",
+    "about_source": "https://en.wikipedia.org/wiki/Left_to_Suffer",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id1455594195",
+      "bandcamp": "https://lefttosuffer.bandcamp.com/",
+      "homepage": "https://lefttosuffer.com/",
+      "instagram": "https://www.instagram.com/lefttosuffer/",
+      "qobuz": "https://open.qobuz.com/artist/7684844",
+      "soundcloud": "https://soundcloud.com/lefttosuffer",
+      "spotify": "https://open.spotify.com/artist/36d1uVy1ZuZWqfnsPxCUOk",
+      "youtube": "https://www.youtube.com/channel/UC-zsNYoNxJrvAl0EjPAwzVA"
+    },
+    "mbid": "72956623-0271-4892-acca-1506e95c714d"
+  },
   "Legend of Zelda Symphony": {
     "checked": "2026-10-31"
   },
@@ -6409,6 +6684,16 @@
   "Lilly Hiatt & Trever M. Keith": {
     "checked": "2026-11-18"
   },
+  "Linafornia": {
+    "about": "Person from Los Angeles.",
+    "about_source": "https://musicbrainz.org/artist/01ebed9a-b2e9-4a28-9244-72481e05469b",
+    "checked": "2026-12-16",
+    "links": {
+      "bandcamp": "https://linafornia.bandcamp.com/",
+      "soundcloud": "https://soundcloud.com/linafornia"
+    },
+    "mbid": "01ebed9a-b2e9-4a28-9244-72481e05469b"
+  },
   "Lisa Loeb": {
     "about": "Lisa Anne Loeb is an American singer-songwriter, musician, author and actress. She started her career with \"Stay \" (1994) from the film Reality Bites, the first number-one single on the Billboard Hot 100 for an artist without a recording contract.",
     "about_source": "https://en.wikipedia.org/wiki/Lisa_Loeb",
@@ -6434,6 +6719,9 @@
   },
   "Loch": {
     "checked": "2026-10-31"
+  },
+  "Lol Tolhurst, co-founder of The Cure": {
+    "checked": "2026-12-16"
   },
   "Longstocking": {
     "checked": "2026-10-31"
@@ -6813,6 +7101,9 @@
   "Mark Guiliana BEAT MUSIC": {
     "checked": "2026-10-31"
   },
+  "Marlee Black": {
+    "checked": "2026-12-16"
+  },
   "Marques Wyatt": {
     "about": "Person from United States.",
     "about_source": "https://musicbrainz.org/artist/9e421689-7de7-4d81-ab70-b5f90360eb38",
@@ -6821,6 +7112,21 @@
   },
   "Marques Wyatt (Deep-LA)": {
     "checked": "2026-10-31"
+  },
+  "Martin Luke Brown": {
+    "about": "Person from United Kingdom.",
+    "about_source": "https://musicbrainz.org/artist/79aaf5c5-c0d8-4f8a-ab80-f5c93b417a53",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/mx/artist/id883292185",
+      "bandcamp": "https://martinlukebrown.bandcamp.com/",
+      "homepage": "http://www.martinlukebrown.com/",
+      "instagram": "https://www.instagram.com/martinlukebrown/",
+      "soundcloud": "https://soundcloud.com/martinlukebrown",
+      "spotify": "https://open.spotify.com/artist/7L2rePM60cIztWZ7cLlskE",
+      "youtube": "https://www.youtube.com/martinlukebrown"
+    },
+    "mbid": "79aaf5c5-c0d8-4f8a-ab80-f5c93b417a53"
   },
   "Marty Schwartz workshop and show": {
     "checked": "2026-10-31"
@@ -6947,6 +7253,21 @@
   "Maybellene Ryder": {
     "checked": "2026-12-10"
   },
+  "Mayday Parade": {
+    "about": "Mayday Parade is an American rock band formed in Tallahassee, Florida, in 2005, as the result of a merger between two local Tallahassee bands, Kid Named Chicago and Defining Moment. Their debut EP Tales Told by Dead Friends was released in 2006 and sold over 50,000 copies without any label support.",
+    "about_source": "https://en.wikipedia.org/wiki/Mayday_Parade",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/artist/id192466619",
+      "bandcamp": "https://maydayparade.bandcamp.com/",
+      "homepage": "http://maydayparade.com/",
+      "instagram": "https://www.instagram.com/maydayparadeband/",
+      "soundcloud": "https://soundcloud.com/maydayparade",
+      "spotify": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy",
+      "youtube": "https://www.youtube.com/channel/UCBK4V-rBGFPcCSMI73rNUXA"
+    },
+    "mbid": "39076047-fce8-44cc-a388-4f6baba4acb4"
+  },
   "Maylee Todd": {
     "about": "Maylee Vera Todd is a Canadian independent musician, performance artist and producer based in Toronto, Ontario, Canada.",
     "about_source": "https://en.wikipedia.org/wiki/Maylee_Todd",
@@ -7043,6 +7364,19 @@
       "spotify": "https://open.spotify.com/artist/1CaCR4aY8KkwBTIVgAsl2L"
     },
     "mbid": "7062683d-df79-4b48-a820-ccc27da43401"
+  },
+  "Mergui": {
+    "about": "Yehonatan Ya'akov \"Jonathan\" Mergui, also known professionally by his surname Mergui (מרגי), is an Israeli singer, actor and dancer. He attained his fame following his participation on the fifth season of the Israeli reality show Rising Star, where he finished second place in the competition.",
+    "about_source": "https://en.wikipedia.org/wiki/Jonathan_Mergui",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/il/artist/1423596903",
+      "instagram": "https://www.instagram.com/mergui/",
+      "qobuz": "https://open.qobuz.com/artist/3893353",
+      "spotify": "https://open.spotify.com/artist/6grXi1oBW9ayoP4FTt4r2Z",
+      "youtube": "https://music.youtube.com/channel/UCDU-0uYV1fLq0yAs3OuiYZQ?feature=gws_kp_artist&feature=gws_kp_artist"
+    },
+    "mbid": "e64eef7f-c698-469d-a2b3-75837934ec77"
   },
   "Mermaid Island": {
     "checked": "2026-10-31",
@@ -7348,6 +7682,9 @@
   "Mothica (DJ)": {
     "checked": "2026-11-18"
   },
+  "Mr. Dinkles": {
+    "checked": "2026-12-16"
+  },
   "Mrs. Magician": {
     "about": "Group from United States.",
     "about_source": "https://musicbrainz.org/artist/26f77379-968b-4435-b486-fc9acb4590d3",
@@ -7378,6 +7715,15 @@
     },
     "mbid": "c07f0676-9143-4217-8a9f-4c26bd636f13"
   },
+  "MyVeronica": {
+    "about": "Group from Los Angeles.",
+    "about_source": "https://musicbrainz.org/artist/7ebb7e87-1ef1-4003-91e4-3bccd3be0376",
+    "checked": "2026-12-16",
+    "links": {
+      "bandcamp": "https://myveronica.bandcamp.com/"
+    },
+    "mbid": "7ebb7e87-1ef1-4003-91e4-3bccd3be0376"
+  },
   "NAMITO X MILI": {
     "checked": "2026-11-25"
   },
@@ -7396,6 +7742,17 @@
     },
     "mbid": "d2a36c92-546b-4b81-b31b-23e21d2ea6ee"
   },
+  "NERIAH": {
+    "about": "Person from Los Angeles.",
+    "about_source": "https://musicbrainz.org/artist/74d227ca-873e-4dd0-92d5-909caf71e7b2",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/gb/artist/1535542133",
+      "qobuz": "https://open.qobuz.com/artist/6406623",
+      "spotify": "https://open.spotify.com/artist/1dUrqVHcv2FCXxlIqzIbiG"
+    },
+    "mbid": "74d227ca-873e-4dd0-92d5-909caf71e7b2"
+  },
   "NEW YEARS F*CKING EVE": {
     "checked": "2026-12-03"
   },
@@ -7413,6 +7770,9 @@
   },
   "Narc": {
     "checked": "2026-11-11"
+  },
+  "Nate Donmoyer of Kumo 99": {
+    "checked": "2026-12-16"
   },
   "Nate Varrone": {
     "checked": "2026-10-31"
@@ -7593,6 +7953,18 @@
       "youtube": "https://www.youtube.com/channel/UCcwCiUrlKs8dThVvGDcXkKg"
     },
     "mbid": "6897b46a-9236-4480-9ed7-300f6b85d62f"
+  },
+  "Nine Treasures": {
+    "about": "Nine Treasures is a Inner Mongolian folk metal group with members mostly from the autonomous region of Inner Mongolia in China. Founded in 2010, the group combines traditional Mongolian music with heavy metal, notably using traditional instruments and overtone singing techniques.",
+    "about_source": "https://en.wikipedia.org/wiki/Nine_Treasures",
+    "checked": "2026-12-16",
+    "links": {
+      "bandcamp": "https://ninetreasures.bandcamp.com/",
+      "soundcloud": "https://soundcloud.com/ninetreasures",
+      "spotify": "https://open.spotify.com/artist/2ipMoKk1ZQMUlzPIOWbuTp",
+      "youtube": "https://www.youtube.com/channel/UCRdZ2Nb5XxQIacvkPB0LEkQ"
+    },
+    "mbid": "170b3bcd-3f7d-4fbd-a3ed-9c2e10f550ed"
   },
   "Niontay": {
     "about": "Person from United States.",
@@ -7801,11 +8173,17 @@
   "Old Tower, Putrid Marsh & Yellow Gas Flames": {
     "checked": "2026-10-31"
   },
+  "Omnihell Live in Los Angeles": {
+    "checked": "2026-12-16"
+  },
   "Once Upon A Troubadour by Henry Diltz": {
     "checked": "2026-10-31"
   },
   "Open Mike Eagle & Kenny Segal": {
     "checked": "2026-10-31"
+  },
+  "Operator": {
+    "checked": "2026-12-16"
   },
   "Oscar Nuñez": {
     "checked": "2026-10-31"
@@ -7967,6 +8345,21 @@
     },
     "mbid": "32226ad4-6578-45e5-ba89-9e8cd2d92fec"
   },
+  "Pathology": {
+    "about": "Pathology is an American death metal band from San Diego, California, formed in 2006 by drummer Dave Astor. Known for their brutal and aggressive sound, the band has released several albums and gained a dedicated following within the death metal community.",
+    "about_source": "https://en.wikipedia.org/wiki/Pathology_(band)",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/278122556",
+      "bandcamp": "https://pathologymetal.bandcamp.com/",
+      "homepage": "https://www.pathologyband.com/",
+      "instagram": "https://www.instagram.com/pathologyband/",
+      "soundcloud": "https://soundcloud.com/pathologyofficial",
+      "spotify": "https://open.spotify.com/artist/0YLsaJh7FiEOYZugiIE2o3",
+      "youtube": "https://www.youtube.com/@PathologyMetal"
+    },
+    "mbid": "50feb379-8266-4efa-9707-2a4acb2b6b43"
+  },
   "Paul Collins Beat & Exploding Hearts": {
     "checked": "2026-10-31"
   },
@@ -8060,6 +8453,20 @@
     },
     "mbid": "75f1e894-ae83-4819-ad20-b3bacc39c065"
   },
+  "Pink Fuzz": {
+    "about": "Group from Denver.",
+    "about_source": "https://musicbrainz.org/artist/01dab8e8-0fbe-47ee-ba32-1608514c5abe",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/au/artist/1356627190",
+      "bandcamp": "https://pinkfuzz.bandcamp.com/",
+      "homepage": "https://www.pinkfuzzband.com/",
+      "instagram": "https://www.instagram.com/pinkfuzzband/",
+      "soundcloud": "https://soundcloud.com/pinkfuzzband",
+      "spotify": "https://open.spotify.com/artist/1liWP89lUWfAWUowTe5eo7"
+    },
+    "mbid": "01dab8e8-0fbe-47ee-ba32-1608514c5abe"
+  },
   "Piss": {
     "checked": "2026-11-25"
   },
@@ -8149,6 +8556,21 @@
       "youtube": "https://www.youtube.com/channel/UC9Ww_JXd8PPjRFqzZinTtTQ"
     },
     "mbid": "8e3ce660-79ed-4072-bd3d-e8db7a409946"
+  },
+  "Poppy Jean Crawford": {
+    "about": "Person from United States.",
+    "about_source": "https://musicbrainz.org/artist/34b98711-430c-4e35-8395-cdd056ac6a34",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/1252791844",
+      "bandcamp": "https://poppyjeancrawford.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/4kmE1cIX5AhDFxOLOY5HNM",
+      "youtube": "https://www.youtube.com/@poppyjeancrawford1694"
+    },
+    "mbid": "34b98711-430c-4e35-8395-cdd056ac6a34"
+  },
+  "Popular Kids Club": {
+    "checked": "2026-12-16"
   },
   "Portugal the Man": {
     "about": "Portugal. The Man is an American rock band from Wasilla, Alaska, and based in Portland, Oregon.",
@@ -8383,6 +8805,9 @@
       "spotify": "https://open.spotify.com/artist/6DjZSHY1ANtCvlwvy0A469"
     },
     "mbid": "37b94ffb-b6f8-4c4b-8ed6-78efe5689e02"
+  },
+  "Ray Wolff": {
+    "checked": "2026-12-16"
   },
   "Rayland Baxter": {
     "about": "Rayland Baxter is an American alternative country musician from Nashville, Tennessee. He is currently signed to ATO Records.",
@@ -8660,6 +9085,9 @@
   "Rizzers": {
     "checked": "2026-10-31"
   },
+  "Robbie Fulks, Rhett Miller, Tift Merritt": {
+    "checked": "2026-12-16"
+  },
   "Robert Cray Band": {
     "about": "Group from United States, formed 1974.",
     "about_source": "https://musicbrainz.org/artist/9adffe09-8bea-4f08-a409-923ecb3d029d",
@@ -8700,6 +9128,9 @@
       "spotify": "https://open.spotify.com/artist/7Lcln0AXqNHMahrca8KVpy"
     },
     "mbid": "8bc9eeaf-09d3-4716-a1de-6077d4629af0"
+  },
+  "Rogelio Gonzalez of Clave Especial": {
+    "checked": "2026-12-16"
   },
   "Roger Waters Presents LEGACY": {
     "checked": "2026-10-31"
@@ -8814,6 +9245,9 @@
     },
     "mbid": "026a38c8-43eb-4cf9-924f-ada3919970d8"
   },
+  "Russia": {
+    "checked": "2026-12-16"
+  },
   "Russian Circles": {
     "about": "Russian Circles is an American instrumental post-metal band based in Chicago, Illinois. The band was originally formed by childhood friends Mike Sullivan and Dave Turncrantz after their previous musical projects dissolved.",
     "about_source": "https://en.wikipedia.org/wiki/Russian_Circles",
@@ -8840,6 +9274,20 @@
       "youtube": "https://www.youtube.com/channel/UCeS41kdYfgz5L2LmtW_Yaog"
     },
     "mbid": "fa44d136-fa40-4187-b522-8e262b41ac7a"
+  },
+  "Ryan Nevis": {
+    "checked": "2026-12-16"
+  },
+  "S. Carey": {
+    "about": "Sean Carey, also known as S. Carey, is an American musician from Lake Geneva, Wisconsin, best known as the drummer and supporting vocalist of indie folk band Bon Iver.",
+    "about_source": "https://en.wikipedia.org/wiki/S._Carey",
+    "checked": "2026-12-16",
+    "links": {
+      "bandcamp": "https://scarey.bandcamp.com/",
+      "homepage": "http://scarey.org/",
+      "spotify": "https://open.spotify.com/artist/2LSJrlndCuTpdEluvYHc2E"
+    },
+    "mbid": "c302345e-54ae-4b4c-8708-1b949a7c4d49"
   },
   "S8nt Elektric": {
     "about": "Group from United States.",
@@ -9088,6 +9536,9 @@
   },
   "Sam Weber": {
     "checked": "2026-10-31"
+  },
+  "Sammy Siegler of Youth of Today and Rival Schools": {
+    "checked": "2026-12-16"
   },
   "Samy Sharif": {
     "about": "Person from United States, born 1991.",
@@ -9735,6 +10186,9 @@
   "Special GuestsBReal": {
     "checked": "2026-12-10"
   },
+  "Special guest DJs + a surprise guest": {
+    "checked": "2026-12-16"
+  },
   "Spike Hellis": {
     "about": "Group from Los Angeles.",
     "about_source": "https://musicbrainz.org/artist/8f38ffb7-6741-4412-9e8c-8ca99ff9873f",
@@ -9838,6 +10292,9 @@
   },
   "Star Lady": {
     "checked": "2026-10-31"
+  },
+  "Star Wars Live In Concert": {
+    "checked": "2026-12-16"
   },
   "Star Wars Night": {
     "checked": "2026-10-31"
@@ -10133,6 +10590,9 @@
     },
     "mbid": "02452937-d06b-4e9f-966d-8477bae38ddc"
   },
+  "Sweat": {
+    "checked": "2026-12-16"
+  },
   "Sweet Bread": {
     "checked": "2026-11-25"
   },
@@ -10312,6 +10772,20 @@
     },
     "mbid": "32441bf8-f9dc-4593-b436-16df00db8b88"
   },
+  "TX2": {
+    "about": "Group from Fort Collins, formed 2015.",
+    "about_source": "https://musicbrainz.org/artist/6093443d-d1fd-4bf0-b058-63840f11c0cd",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/1136613368",
+      "instagram": "https://www.instagram.com/tx2official/",
+      "qobuz": "https://open.qobuz.com/artist/4802956",
+      "soundcloud": "https://soundcloud.com/tx-2",
+      "spotify": "https://open.spotify.com/artist/1QQ0zBYrjIUnXvHf5iiV5H",
+      "youtube": "https://www.youtube.com/user/theotheret"
+    },
+    "mbid": "6093443d-d1fd-4bf0-b058-63840f11c0cd"
+  },
   "Takuya Nakamura": {
     "about": "Person from United States.",
     "about_source": "https://musicbrainz.org/artist/da8a52b3-3432-4f82-aaf9-4e892ea7c847",
@@ -10327,6 +10801,19 @@
   "Talk Time": {
     "checked": "2026-11-26",
     "mbid": "65a51b0c-9b82-4dfb-a93a-a8a2d7d5d680"
+  },
+  "Tall Black Guy": {
+    "about": "Person from United States, born 1982.",
+    "about_source": "https://musicbrainz.org/artist/cd5d99cf-1910-46e8-a7d1-b76c6c0f3c9c",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/452530752",
+      "homepage": "http://www.tallblackguyproductions.com/",
+      "instagram": "https://www.instagram.com/tallblackguyproductions/",
+      "soundcloud": "https://soundcloud.com/tallblackguyproductions",
+      "spotify": "https://open.spotify.com/artist/2bz6GlqjAN5fTFWvy0rmSP"
+    },
+    "mbid": "cd5d99cf-1910-46e8-a7d1-b76c6c0f3c9c"
   },
   "Tall Black Guy \"Let's Take a Trip\" 10th Anniversary": {
     "checked": "2026-10-31"
@@ -10378,6 +10865,20 @@
       "spotify": "https://open.spotify.com/artist/2nBESHLVErh34gRaXhIB18"
     },
     "mbid": "32fccc0d-2e88-47da-b9be-d9584cd23333"
+  },
+  "Taylor Acorn": {
+    "about": "Person from Nashville, born 1994.",
+    "about_source": "https://musicbrainz.org/artist/afefaa4b-04e2-4325-bc78-58a3e2f5b48d",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id1161476048",
+      "homepage": "https://www.tayloracorn.com/",
+      "instagram": "https://www.instagram.com/tayloracornmusic/",
+      "soundcloud": "https://soundcloud.com/tayloracorn",
+      "spotify": "https://open.spotify.com/artist/1A0WloDoRE88uUwo3wensY",
+      "youtube": "https://www.youtube.com/channel/UCsYXWutBC1Ta8UVL9RHyCUw"
+    },
+    "mbid": "afefaa4b-04e2-4325-bc78-58a3e2f5b48d"
   },
   "Taylor Armstrong": {
     "about": "Person from San Diego.",
@@ -10707,6 +11208,9 @@
       "youtube": "https://www.youtube.com/channel/UCgnWTNa4bOAC5MEKiSQV2Wg"
     },
     "mbid": "aafe3816-2d68-4528-adda-d68514c940d4"
+  },
+  "The Comedians": {
+    "checked": "2026-12-16"
   },
   "The Country Christmas Toy Drive": {
     "checked": "2026-12-03"
@@ -11044,6 +11548,9 @@
       "youtube": "https://www.youtube.com/channel/UCYG5d3xarJO5mnupUzFLtCQ"
     },
     "mbid": "6a125082-74c4-4a1b-bf4b-d91d9cafde4c"
+  },
+  "The Loved Ones": {
+    "checked": "2026-12-16"
   },
   "The Man The Myth The Meatslab": {
     "about": "Person from United Kingdom.",
@@ -11395,6 +11902,9 @@
   "Thief": {
     "checked": "2026-11-18"
   },
+  "Third Eye Blind & 311": {
+    "checked": "2026-12-16"
+  },
   "Thoom": {
     "checked": "2026-11-26"
   },
@@ -11561,6 +12071,16 @@
   "Tommy Pelter": {
     "checked": "2026-11-11"
   },
+  "Tommy Peltier": {
+    "about": "Person from United States, born 1935.",
+    "about_source": "https://musicbrainz.org/artist/3ebb75e5-86d9-4efb-985c-168ff7da19c7",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id15799214",
+      "homepage": "https://www.tommypeltier.com/"
+    },
+    "mbid": "3ebb75e5-86d9-4efb-985c-168ff7da19c7"
+  },
   "Tommy Stinson": {
     "about": "Thomas Eugene Stinson is an American rock musician. He came to prominence in the 1980s as the bass guitarist for The Replacements, one of the definitive American alternative rock groups.",
     "about_source": "https://en.wikipedia.org/wiki/Tommy_Stinson",
@@ -11671,6 +12191,9 @@
       "spotify": "https://open.spotify.com/artist/7hmPErlX3ndzdXcrg8WblE"
     },
     "mbid": "cd3808ec-5766-42c4-90eb-fa6b0c1a3c95"
+  },
+  "Trinity Mei": {
+    "checked": "2026-12-16"
   },
   "Trippie Redd": {
     "about": "Michael Lamar White II, known professionally as Trippie Redd, is an American rapper, singer, and songwriter. Born and raised in Canton, Ohio, he has contributed to the progression of emo rap and rage, a subgenre of trap music.",
@@ -11876,6 +12399,9 @@
     },
     "mbid": "674a7e8c-9682-419a-8e05-2358e28b5359"
   },
+  "UpDating": {
+    "checked": "2026-12-16"
+  },
   "VESSBROZ Live": {
     "checked": "2026-10-31"
   },
@@ -11947,6 +12473,16 @@
   },
   "Venna": {
     "checked": "2026-10-31"
+  },
+  "Vernon Reid": {
+    "about": "Vernon Alphonsus Reid is a British-born American guitarist, producer, and songwriter best known as the founder of the rock band Living Colour.",
+    "about_source": "https://en.wikipedia.org/wiki/Vernon_Reid",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/3970174",
+      "spotify": "https://open.spotify.com/artist/1nCiDbYWnN9G4VQ4LxeyxD"
+    },
+    "mbid": "6b429638-0cb7-44b1-8b2c-691ee0e52ef7"
   },
   "Video Premiere Party": {
     "checked": "2026-10-31"
@@ -12135,6 +12671,21 @@
       "spotify": "https://open.spotify.com/artist/6wE3e84Zg41JF04Z39i5wv"
     },
     "mbid": "17bdc2bd-dcec-4267-aa4c-87238f763066"
+  },
+  "Winds of Plague": {
+    "about": "Winds of Plague is an American deathcore band from Upland, California. Formed in 2002, the band is known for being one of the first deathcore bands to incorporate symphonic elements into their music.",
+    "about_source": "https://en.wikipedia.org/wiki/Winds_of_Plague",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id271251467",
+      "homepage": "https://windsofplague.net/",
+      "instagram": "https://www.instagram.com/windsofplagueofficial/",
+      "qobuz": "https://open.qobuz.com/artist/572438",
+      "soundcloud": "https://soundcloud.com/windsofplague",
+      "spotify": "https://open.spotify.com/artist/080xIP1qfuknBNYEYPuH1v",
+      "youtube": "https://www.youtube.com/channel/UCpWGgehgOohTwKAtfe3k6uA"
+    },
+    "mbid": "37661f69-2801-409e-847d-3c8b58d2ad0a"
   },
   "Windwaker": {
     "checked": "2026-10-31"
@@ -12583,6 +13134,9 @@
     },
     "mbid": "00d0f0fa-a48c-416d-b4ff-25a290ce82d8"
   },
+  "i4kt": {
+    "checked": "2026-12-16"
+  },
   "iDKHOW": {
     "checked": "2026-10-31"
   },
@@ -12707,6 +13261,21 @@
   },
   "snyderablock with Cash Kingston": {
     "checked": "2026-11-18"
+  },
+  "spill tab": {
+    "about": "Claire Chicha, known by her stage name Spill Tab, is a Los Angeles-based singer-songwriter. She sings in English and French.",
+    "about_source": "https://en.wikipedia.org/wiki/Spill_Tab",
+    "checked": "2026-12-16",
+    "links": {
+      "apple_music": "https://itunes.apple.com/us/artist/id1440467280",
+      "bandcamp": "https://spilltab.bandcamp.com/",
+      "instagram": "https://www.instagram.com/spill.tab/",
+      "qobuz": "https://www.qobuz.com/us-en/interpreter/-/7696178",
+      "soundcloud": "https://soundcloud.com/spilltab",
+      "spotify": "https://open.spotify.com/artist/3qqkHeEhezlIaNj1vFYH2r",
+      "youtube": "https://www.youtube.com/@spilltab"
+    },
+    "mbid": "12f8b9d5-fd3f-4182-8a3f-bbd517c709cf"
   },
   "strawflower": {
     "about": "Group from Rio Rancho, formed 2017.",
