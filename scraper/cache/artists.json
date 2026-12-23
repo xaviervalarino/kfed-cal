@@ -8,6 +8,9 @@
   "100 Flowers": {
     "checked": "2026-12-16"
   },
+  "120 MINUTES": {
+    "checked": "2026-12-23"
+  },
   "14KT": {
     "about": "Person from United States, born 1980.",
     "about_source": "https://musicbrainz.org/artist/4cc6187d-ea7c-4b60-adfa-7cbe83d468b4",
@@ -152,6 +155,9 @@
   },
   "A New Year’s Eve Celebration with LA Dead Night Allstars": {
     "checked": "2026-11-25"
+  },
+  "A New Year’s Eve Celebration with LA Dead Night Allstars (ft. members of Grateful Shred, Sunstroke Serenaders, and Richard Pictures)": {
+    "checked": "2026-12-23"
   },
   "A Perfect Circle": {
     "about": "A Perfect Circle is an American rock supergroup formed in Los Angeles, California, in 1999 by guitarist Billy Howerdel and Tool vocalist Maynard James Keenan.",
@@ -1774,6 +1780,15 @@
     },
     "mbid": "7621d315-cc2e-40c5-ac86-9a62fa8accb0"
   },
+  "Brookelen": {
+    "about": "Person from Los Angeles.",
+    "about_source": "https://musicbrainz.org/artist/e403b4b6-c0ce-483c-b67f-a4c6421a65ac",
+    "checked": "2026-12-23",
+    "links": {
+      "instagram": "https://www.instagram.com/brookelen/"
+    },
+    "mbid": "e403b4b6-c0ce-483c-b67f-a4c6421a65ac"
+  },
   "Brothel in Belize": {
     "checked": "2026-10-31",
     "links": {
@@ -1899,6 +1914,9 @@
   },
   "CLOSED Tonight": {
     "checked": "2026-12-10"
+  },
+  "CLOSED on Dec 24th and Dec 25th": {
+    "checked": "2026-12-23"
   },
   "CLUB DISINTEGRATION": {
     "checked": "2026-12-16"
@@ -6166,6 +6184,19 @@
     "about_source": "https://musicbrainz.org/artist/0cb4934b-f0ea-479f-9b0b-6bc95b44ab7d",
     "checked": "2026-10-31",
     "mbid": "0cb4934b-f0ea-479f-9b0b-6bc95b44ab7d"
+  },
+  "Kira Soltanovich": {
+    "about": "Person.",
+    "about_source": "https://musicbrainz.org/artist/6c34a810-020b-454a-bb7c-f9339e97a640",
+    "checked": "2026-12-23",
+    "links": {
+      "apple_music": "https://music.apple.com/us/artist/377639815",
+      "homepage": "https://www.kiracomedy.com/",
+      "instagram": "https://www.instagram.com/kiracomedy/",
+      "spotify": "https://open.spotify.com/artist/5tSwJsOzi3V8gBDEbWWLwq",
+      "youtube": "https://www.youtube.com/user/KiraSoltanovich"
+    },
+    "mbid": "6c34a810-020b-454a-bb7c-f9339e97a640"
   },
   "Kit Major": {
     "about": "Person.",
@@ -11607,6 +11638,9 @@
   },
   "The New Over": {
     "checked": "2026-12-10"
+  },
+  "The New-Over": {
+    "checked": "2026-12-23"
   },
   "The Nutcracker": {
     "checked": "2026-10-31"
