@@ -1,80 +1,7 @@
 {
-  "updated": "2026-12-23T17:28:43+00:00",
+  "updated": "2026-12-30T22:21:00+00:00",
   "timezone": "America/Los_Angeles",
   "artists": {
-    "Tiffany Haddish": {
-      "image": "https://s1.ticketm.net/dam/a/055/6c45506b-40ac-430f-ab82-6ce05178c055_RETINA_LANDSCAPE_16_9.jpg"
-    },
-    "Dovi Neuburger": {
-      "image": "https://s1.ticketm.net/dam/a/d22/47417614-2ccb-471a-ad17-02a270a79d22_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "instagram": "https://www.instagram.com/dovineuburger/"
-      }
-    },
-    "Kira Soltanovich": {
-      "about": "Person.",
-      "about_source": "https://musicbrainz.org/artist/6c34a810-020b-454a-bb7c-f9339e97a640",
-      "image": "https://s1.ticketm.net/dam/a/07e/47aea098-112d-4bed-bec1-1acba32b507e_1308331_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/5tSwJsOzi3V8gBDEbWWLwq",
-        "apple_music": "https://music.apple.com/us/artist/377639815",
-        "youtube": "https://www.youtube.com/user/KiraSoltanovich",
-        "homepage": "https://www.kiracomedy.com/",
-        "instagram": "https://www.instagram.com/kiracomedy/"
-      },
-      "mbid": "6c34a810-020b-454a-bb7c-f9339e97a640"
-    },
-    "Blu": {
-      "about": "Johnson Barnes III, better known by his stage name Blu, is an American rapper and record producer from Los Angeles, California. He performs as one half of the duo Blu & Exile, which was formed in 2007 and who released their debut studio album, Below the Heavens in July of that year.",
-      "about_source": "https://en.wikipedia.org/wiki/Blu_(rapper)",
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/0mC8byrx1zDu7W1ajRgR2T?autoplay=true",
-        "bandcamp": "https://blu-ep.bandcamp.com/",
-        "qobuz": "https://open.qobuz.com/artist/448776",
-        "apple_music": "https://music.apple.com/ca/artist/bl%C3%BC/1592334858",
-        "youtube": "https://www.youtube.com/channel/UCArwJ_oPoBLWAf-gyBTLrTg",
-        "instagram": "https://www.instagram.com/bluherfavcolor/?hl=en"
-      },
-      "mbid": "dc1610f0-2838-46cb-98d7-9b6b073a7408"
-    },
-    "Propaganda": {
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg"
-    },
-    "Trizz": {
-      "about": "Person.",
-      "about_source": "https://musicbrainz.org/artist/d885b9e7-7d94-4674-af64-45a2a8d5487e",
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/4QwsxEekjYcqWkuqk2M8fb",
-        "apple_music": "https://itunes.apple.com/us/artist/id413100594"
-      },
-      "mbid": "d885b9e7-7d94-4674-af64-45a2a8d5487e"
-    },
-    "CAM GNARLY": {
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg"
-    },
-    "TSPOKES": {
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "instagram": "https://www.instagram.com/tspokesmusic"
-      }
-    },
-    "Dirty Birdy": {
-      "about": "Person from California.",
-      "about_source": "https://musicbrainz.org/artist/33a1dcc2-2af3-49e7-b77b-cd62b88c7688",
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/7wP0iHDhXO6uaLCgsEH76f"
-      },
-      "mbid": "33a1dcc2-2af3-49e7-b77b-cd62b88c7688"
-    },
-    "Eugene O'Neil": {
-      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "instagram": "https://www.instagram.com/eugene_oneil_"
-      }
-    },
     "John Mulaney": {
       "about": "John Edmund Mulaney is an American stand-up comedian, actor, writer, and producer.",
       "about_source": "https://en.wikipedia.org/wiki/John_Mulaney",
@@ -86,35 +13,6 @@
         "instagram": "https://www.instagram.com/johnmulaney/"
       },
       "mbid": "c2159cf3-40a5-4215-a30b-a952ac3f8aca"
-    },
-    "The Little Richards": {
-      "about": "Group.",
-      "about_source": "https://musicbrainz.org/artist/31bdb18a-6b2c-4aef-b634-a7de7f95f2ef",
-      "mbid": "31bdb18a-6b2c-4aef-b634-a7de7f95f2ef"
-    },
-    "Hauntu": {
-      "mbid": "32a97a4e-aaa3-4e3a-b2b1-e941076c0a53"
-    },
-    "The Heaven": {
-      "about": "Group.",
-      "about_source": "https://musicbrainz.org/artist/a5c7ebdc-6595-484a-8829-d867f39f58f6",
-      "mbid": "a5c7ebdc-6595-484a-8829-d867f39f58f6"
-    },
-    "Little Truck": {
-      "links": {
-        "spotify": "https://open.spotify.com/artist/2ARLQXbdz7d5EVgYjzPdJb",
-        "apple_music": "https://music.apple.com/gb/artist/1551265736",
-        "instagram": "https://www.instagram.com/littletruck01/"
-      },
-      "mbid": "b5bc69c8-e5a6-432a-9dfc-4ce2804d4607"
-    },
-    "Brookelen": {
-      "about": "Person from Los Angeles.",
-      "about_source": "https://musicbrainz.org/artist/e403b4b6-c0ce-483c-b67f-a4c6421a65ac",
-      "links": {
-        "instagram": "https://www.instagram.com/brookelen/"
-      },
-      "mbid": "e403b4b6-c0ce-483c-b67f-a4c6421a65ac"
     },
     "Rocco Deluca": {
       "about": "Rocco DeLuca is a California-based folk, soul and blues musician who came to prominence as the lead singer of the four-piece band Rocco DeLuca and the Burden. Since 2009, DeLuca has toured and recorded as a solo artist.",
@@ -164,16 +62,6 @@
         "instagram": "https://www.instagram.com/azyr_music/"
       },
       "mbid": "beed85a2-8c83-4557-bdd8-3e91074a1c70"
-    },
-    "Red Lotus": {
-      "image": "https://s1.ticketm.net/dam/a/9f6/508909fd-b759-4d24-a44d-c7a0196be9f6_RETINA_LANDSCAPE_16_9.jpg",
-      "links": {
-        "spotify": "https://open.spotify.com/artist/66wzgV56SBWa9ckuwGglRs",
-        "apple_music": "https://music.apple.com/us/artist/red-lotus/1496564027",
-        "youtube": "http://youtube.com/channel/UCicSGeTJ9udOCAcyNKzarRA",
-        "homepage": "https://officialredlotus.com/",
-        "instagram": "https://www.instagram.com/red.lotus.music/"
-      }
     },
     "Neurosis": {
       "about": "Group from Bogotá, formed 1987.",
@@ -272,6 +160,159 @@
     },
     "LXGIT": {
       "image": "https://s1.ticketm.net/dam/a/19f/4007d35e-aa02-448f-bd76-833cb100919f_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Alex Hooper": {
+      "image": "https://s1.ticketm.net/dam/a/679/49396ffb-8704-4dc7-a4ef-3ff6fd0cd679_1107161_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Andrea Jin": {
+      "image": "https://s1.ticketm.net/dam/a/528/849aad2c-fdea-48d5-967a-56a278cbb528_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Aparna Nancherla": {
+      "image": "https://s1.ticketm.net/dam/a/a8e/fb47f95c-7c15-4828-9a60-643513551a8e_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Beth Stelling": {
+      "about": "Person from United States.",
+      "about_source": "https://musicbrainz.org/artist/598a5d17-3b42-4b87-84c4-4bfd1ee14441",
+      "image": "https://s1.ticketm.net/dam/a/f09/383ac4be-5cc9-498b-83e1-5ecc560cbf09_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "apple_music": "https://itunes.apple.com/us/album/id56727766335",
+        "homepage": "http://www.beth-stelling.squarespace.com/"
+      },
+      "mbid": "598a5d17-3b42-4b87-84c4-4bfd1ee14441"
+    },
+    "Blair Socci": {
+      "about": "Person.",
+      "about_source": "https://musicbrainz.org/artist/7bdd65f1-70fa-4062-bb8d-3438be3f3c69",
+      "image": "https://s1.ticketm.net/dam/a/f68/03b89bb4-24bf-4a8a-80f6-36cd143e0f68_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "homepage": "https://blairsocci.com/"
+      },
+      "mbid": "7bdd65f1-70fa-4062-bb8d-3438be3f3c69"
+    },
+    "Brent Weinbach": {
+      "image": "https://s1.ticketm.net/dam/a/b39/78c80946-96f4-4215-bc8d-99c506cf9b39_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Carmen Christopher": {
+      "image": "https://s1.ticketm.net/dam/a/b29/374fcd4f-4ebe-4426-acb4-0887454b0b29_RETINA_LANDSCAPE_16_9.jpg",
+      "mbid": "ad6bee98-0943-4b46-8122-53e1bab7e96b"
+    },
+    "Chris Estrada": {
+      "about": "Chris Estrada is an American comedian, writer, and producer. He is the co-creator and star of the Hulu comedy series This Fool (2022–2023).",
+      "about_source": "https://en.wikipedia.org/wiki/Chris_Estrada_(comedian)",
+      "image": "https://s1.ticketm.net/dam/a/389/f7213d9e-00e4-4787-9e18-abf18d5a5389_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "youtube": "https://www.youtube.com/@chrisestradacomedy",
+        "homepage": "https://www.chrisestradacomedy.com/",
+        "instagram": "https://www.instagram.com/ChrisEstradaComic/"
+      },
+      "mbid": "225349ba-4ecb-421d-9570-b9a407330dd9"
+    },
+    "Chris Fairbanks": {
+      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Dulcé Sloan": {
+      "image": "https://s1.ticketm.net/dam/a/c99/def9c37a-77e3-4bd1-9da5-369f62e62c99_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "instagram": "https://www.instagram.com/dulcesloan/"
+      }
+    },
+    "Eliza Skinner": {
+      "about": "Person from United States.",
+      "about_source": "https://musicbrainz.org/artist/59c680b1-eefd-4e39-8817-e38606cfc68e",
+      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "homepage": "https://elizaskinner.com/"
+      },
+      "mbid": "59c680b1-eefd-4e39-8817-e38606cfc68e"
+    },
+    "Erica Rhodes": {
+      "image": "https://s1.ticketm.net/dam/a/ddb/f0164756-29aa-44ec-b850-ebbba6cefddb_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Greg Barris": {
+      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Haley Stiel": {
+      "image": "https://s1.ticketm.net/dam/a/04c/8e831903-a7de-4580-8883-dd461ea7204c_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Ify Nwadiwe": {
+      "image": "https://s1.ticketm.net/dam/a/aff/bd83332b-e9e4-4644-8ede-0926ffbd1aff_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "instagram": "https://www.instagram.com/ifynwadiwe/"
+      }
+    },
+    "Irene Tu": {
+      "image": "https://s1.ticketm.net/dam/a/4db/8f4092bd-1050-47bc-92c4-6a6a7badd4db_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "James Adomian": {
+      "image": "https://s1.ticketm.net/dam/a/70c/65963463-5b0e-42e2-99cf-3b36b46f970c_181651_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Jared Goldstein": {
+      "image": "https://s1.ticketm.net/dam/a/5d3/628362ef-a0b5-48b4-9bb3-e1d1d11525d3_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Johnny Pemberton": {
+      "image": "https://s1.ticketm.net/dam/a/8c6/b5ca2bbb-31a4-46f6-81ae-c3ff040568c6_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Katherine Blanford": {
+      "image": "https://s1.ticketm.net/dam/a/c02/afb63c84-a48e-4c3f-bd0c-5ab1f01aec02_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Langston Kerman": {
+      "image": "https://s1.ticketm.net/dam/a/e44/4bc29e77-29c3-4612-8a07-940b7c870e44_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Laura Peek": {
+      "image": "https://s1.ticketm.net/dam/a/fd3/54093fce-4edb-437a-999d-7a4205744fd3_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Leslie Liao": {
+      "image": "https://s1.ticketm.net/dam/a/3f1/6059274a-73c4-43a2-afca-d8eb2fe163f1_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Mandal": {
+      "image": "https://s1.ticketm.net/dam/a/ad9/c3cc2e4b-b7fc-4cb4-ba25-426ce12e9ad9_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "instagram": "https://www.instagram.com/themandalman/"
+      }
+    },
+    "Matt Braunger": {
+      "about": "Matthew Braunger is an American stand-up comedian, actor, and writer. His most recent special Finally Live In Portland was launched by Comedy Dynamics in 2019.",
+      "about_source": "https://en.wikipedia.org/wiki/Matt_Braunger",
+      "image": "https://s1.ticketm.net/dam/a/545/0edba79d-aa28-41d7-aa03-72fa5fadd545_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "homepage": "http://www.mattbraunger.com/"
+      },
+      "mbid": "01c9eb45-f74e-40bf-bd15-02cc6f6fccbd"
+    },
+    "Mo Welch": {
+      "image": "https://s1.ticketm.net/dam/a/2d8/63ce0230-e778-4a2a-b4dc-f0d52ca542d8_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Moses Storm": {
+      "image": "https://s1.ticketm.net/dam/a/771/b9acc191-0884-48fb-9aa9-4ee51b961771_1151311_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Moshe Kasher": {
+      "image": "https://s1.ticketm.net/dam/a/f8c/b466287f-a56a-41cc-b701-9d34da431f8c_739441_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Nick Rutherford": {
+      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Rachel Scanlon": {
+      "image": "https://s1.ticketm.net/dam/a/2db/f9d498c8-9be2-4b4a-b0fd-7134f57892db_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Rob Haze": {
+      "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Ryan O'Flanagan": {
+      "image": "https://s1.ticketm.net/dam/a/238/f84e31a1-47e8-4467-b6a6-8bf2f699a238_1181621_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Shapel Lacey": {
+      "image": "https://s1.ticketm.net/dam/a/a68/fd4f84db-46eb-4644-b4eb-f831a4c28a68_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "Whitmer Thomas": {
+      "image": "https://s1.ticketm.net/dam/a/b7a/6f23e539-a427-4da5-a2ab-11ad83948b7a_RETINA_LANDSCAPE_16_9.jpg"
+    },
+    "BATASTROPHE": {
+      "about": "Group from Brazil.",
+      "about_source": "https://musicbrainz.org/artist/2ea21597-f8c9-4eed-b40c-33e34a497bea",
+      "links": {
+        "bandcamp": "https://batastrophe.bandcamp.com/"
+      },
+      "mbid": "2ea21597-f8c9-4eed-b40c-33e34a497bea"
     },
     "Tashaki Miyaki": {
       "about": "Tashaki Miyaki is an American rock band from Los Angeles, California. Formed in 2011, they immediately began to garner the attention of taste makers such as The Guardian, NME, Mojo Magazine, KCRW and The New York Times for their paisley underground/dream pop–inspired sound and cinematic videos.",
@@ -393,6 +434,12 @@
       "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
       "links": {
         "spotify": "https://open.spotify.com/artist/0wYkkHhKWGBZ3NxdskkQpw"
+      }
+    },
+    "Roz Hernandez": {
+      "image": "https://s1.ticketm.net/dam/a/282/173d633a-b102-494e-af81-2c75ccbec282_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "homepage": "https://www.rozhernandeztour.com/"
       }
     },
     "Three Bad Jacks": {
@@ -525,9 +572,6 @@
         "homepage": "http://www.killola.com/"
       },
       "mbid": "22472873-a9d5-4c9b-be81-6e39770bf77b"
-    },
-    "Carmen Christopher": {
-      "mbid": "ad6bee98-0943-4b46-8122-53e1bab7e96b"
     },
     "Greensky Bluegrass": {
       "about": "Greensky Bluegrass is a five-piece American bluegrass jam band founded in Kalamazoo, Michigan in mid-2000. The band has evolved over the years, growing from 3 to 5 members, adding electric effects, and touring with a full light show.",
@@ -1679,6 +1723,9 @@
         "instagram": "http://instagram.com/blueoctoberband"
       },
       "mbid": "d6a3eeec-cde0-4c10-89b2-93e0bd5f34e6"
+    },
+    "lilbubblegum": {
+      "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_LANDSCAPE_16_9.jpg"
     },
     "Polyphia": {
       "about": "Polyphia is an American rock band based in Plano, Texas, formed in 2010. The group consists of guitarists Tim Henson and Scott LePage, bassist Clay Gober, and drummer Clay Aeschliman.",
@@ -4775,9 +4822,16 @@
       "image": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_LANDSCAPE_16_9.jpg"
     },
     "Lia Juno": {
-      "about": "Person from Los Angeles.",
-      "about_source": "https://musicbrainz.org/artist/7066181c-357e-4c8e-b2a9-c4e7c3c54dce",
-      "mbid": "7066181c-357e-4c8e-b2a9-c4e7c3c54dce"
+      "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_RETINA_LANDSCAPE_16_9.jpg",
+      "links": {
+        "spotify": "https://open.spotify.com/artist/7n9lO4WwmeJPLBJ5NFXPoe",
+        "bandcamp": "https://liajuno.bandcamp.com/",
+        "apple_music": "https://music.apple.com/us/artist/lia-juno/1769339406",
+        "soundcloud": "https://soundcloud.com/lia-juno",
+        "youtube": "https://www.youtube.com/channel/UCKJsfEdg169lTU5VddbXNzA",
+        "homepage": "https://www.liajuno.com/",
+        "instagram": "https://www.instagram.com/liaajuno/"
+      }
     },
     "Joe Pug": {
       "about": "Joe Pug is an American singer-songwriter from Greenbelt, Maryland. He has released two EPs, as well as the albums Messenger, The Great Despiser, Windfall, The Flood in Color, and The Diving Sun.",
@@ -7327,249 +7381,6 @@
     {
       "venue": "Permanent Records Roadhouse",
       "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-23",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "Disco Christmas with Shana Sarett",
-      "details": "FREE DANCE PARTY",
-      "start": "2026-12-23T21:00",
-      "price": "free",
-      "url": "https://dice.fm/event/6b185102385908000116fdeb",
-      "image": "https://dice-media.imgix.net/attachments/2026-12-09/1db486d4-eb37-4781-a4b7-2e31b26debea.jpg?rect=0%2C39%2C1116%2C1116",
-      "source_id": "dice:6b185102385908000116fdeb"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-24",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "CLOSED on Dec 24th and Dec 25th",
-      "start": "2026-12-24T18:00",
-      "price": "free",
-      "status": "sold_out",
-      "url": "https://dice.fm/event/6b16ffc0891cfb0001721412",
-      "image": "https://dice-media.imgix.net/attachments/2022-10-24/1ba3efca-d82a-4f43-aba5-9b083582cbde.jpg?rect=0%2C0%2C1000%2C1000",
-      "source_id": "dice:6b16ffc0891cfb0001721412"
-    },
-    {
-      "venue": "The Wiltern",
-      "title": "Merry Erev Xmas Elon Gold and Friends",
-      "support": [
-        "Tiffany Haddish",
-        "Dovi Neuburger",
-        "Kira Soltanovich"
-      ],
-      "start": "2026-12-24T19:00",
-      "doors": "18:00",
-      "age": "All ages",
-      "url": "https://www.ticketmaster.com/merry-erev-xmas-elon-gold-and-los-angeles-california-12-24-2026/event/09006506CBA3CD7B",
-      "ticket_url": "https://www.ticketmaster.com/merry-erev-xmas-elon-gold-and-los-angeles-california-12-24-2026/event/09006506CBA3CD7B",
-      "image": "https://s1.ticketm.net/dam/a/3c1/c5328b40-9e8b-4a17-8336-16f954d4f3c1_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv1AaZkfkGkd5IHgD"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-26",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "The Regent",
-      "title": "A VERY MAJESTIC SHOW:NOA JAMES & FRIENDS Celebration & Toy Drive",
-      "support": [
-        "Blu",
-        "Propaganda",
-        "Trizz",
-        "CAM GNARLY",
-        "TSPOKES",
-        "Dirty Birdy",
-        "Eugene O'Neil"
-      ],
-      "start": "2026-12-26T19:00",
-      "doors": "18:00",
-      "age": "18+",
-      "url": "https://www.ticketmaster.com/a-very-majestic-shownoa-james-friends-los-angeles-california-12-26-2026/event/0900654DDD03DC0A",
-      "ticket_url": "https://www.ticketmaster.com/a-very-majestic-shownoa-james-friends-los-angeles-california-12-26-2026/event/0900654DDD03DC0A",
-      "image": "https://s1.ticketm.net/dam/e/518/a82c99c4-0b00-45b7-bcfc-9b5286c95518_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv170Z_fGkMqZWY1"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "120 MINUTES",
-      "details": "90s ALTERNATIVE NIGHT - Early Dance Party",
-      "start": "2026-12-26T19:00",
-      "price": "free",
-      "url": "https://dice.fm/event/6b22da254a3c000001af0ca5",
-      "image": "https://dice-media.imgix.net/attachments/2026-12-16/46d4d431-2a52-4cf7-8cdc-1e043cf1a92a.jpg?rect=0%2C13%2C1200%2C1200",
-      "source_id": "dice:6b22da254a3c000001af0ca5"
-    },
-    {
-      "venue": "Lodge Room",
-      "title": "The Day After Xmas Holiday Party",
-      "support": [
-        "Special guest DJs + a surprise guest"
-      ],
-      "details": "Utopia Tribe presents",
-      "start": "2026-12-26T20:00",
-      "doors": "20:00",
-      "price": "$10",
-      "url": "https://www.lodgeroomhlp.com/shows/utopia-tribe-presents-the-day-after-xmas-holiday-party/",
-      "image": "https://www.lodgeroomhlp.com/wp-content/uploads/2026/12/Utopia-Art-Deco-Ticket-1024x646.png",
-      "source_id": "tessera:36614"
-    },
-    {
-      "venue": "The Vermont",
-      "title": "WA$TED x TRINITY",
-      "details": "ANIME",
-      "start": "2026-12-26T21:30",
-      "price": "$20.05",
-      "url": "https://www.vermonthollywood.com/events/wated-x-trinity-anime/",
-      "ticket_url": "https://www.eventbrite.com/e/wated-x-trinity-anime-the-vermont-hollywood-18-tickets-2004499738678",
-      "image": "https://www.vermonthollywood.com/wp-content/uploads/2026/11/https2F2Fcdn.jpg",
-      "source_id": "tribe:7798"
-    },
-    {
-      "venue": "El Cid",
-      "title": "Silver Lake Hinge IRL Holiday Party",
-      "start": "2026-12-26T22:00",
-      "url": "https://dice.fm/event/6b1077dd5e12ec0001d4e79f",
-      "image": "https://dice-media.imgix.net/attachments/2026-12-02/7d827848-3700-4927-b214-e304d3599e55.jpg?rect=21%2C16%2C1038%2C1038",
-      "source_id": "dice:6b1077dd5e12ec0001d4e79f"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "Kulture Klub",
-      "details": "The '80s Dance Party",
-      "start": "2026-12-26T22:00",
-      "price": "free",
-      "url": "https://dice.fm/event/6a5692b5e30a5400013ec883",
-      "image": "https://dice-media.imgix.net/attachments/2024-08-15/6b4aa5aa-0755-4575-938b-a4fc51e09dac.jpg?rect=0%2C0%2C1620%2C1620",
-      "source_id": "dice:6a5692b5e30a5400013ec883"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-27",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "El Cid",
-      "title": "Hot Dog Sundays",
-      "start": "2026-12-27T16:00",
-      "price": "$13.65",
-      "url": "https://dice.fm/event/6afceba05a54bd00011732cb",
-      "image": "https://dice-media.imgix.net/attachments/2024-09-05/ca339400-c4fb-4946-9f5f-69ad7033937d.jpg?rect=0%2C0%2C936%2C936",
-      "source_id": "dice:6afceba05a54bd00011732cb"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "Solo Acoustic Performance by Friends in Real Life",
-      "start": "2026-12-27T19:00",
-      "price": "$26.78",
-      "url": "https://dice.fm/event/6aba8b70d5c9ee0001539fa5",
-      "image": "https://dice-media.imgix.net/attachments/2026-09-28/99e2880b-31a9-4cfd-85fe-f30cc499e9e3.jpg?rect=0%2C0%2C800%2C800",
-      "source_id": "dice:6aba8b70d5c9ee0001539fa5"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-28",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "The Wiltern",
-      "title": "John Mulaney",
-      "details": "Mister Whatever",
-      "start": "2026-12-28T19:30",
-      "doors": "18:30",
-      "age": "All ages",
-      "url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-28-2026/event/0900652A0E921C15",
-      "ticket_url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-28-2026/event/0900652A0E921C15",
-      "image": "https://s1.ticketm.net/dam/a/b30/ccd9ebe2-c301-4487-bbe4-5bd6be744b30_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv170Z_3GkIC0-Y4"
-    },
-    {
-      "venue": "Lodge Room",
-      "title": "It Came From San Diego",
-      "support": [
-        "The Little Richards",
-        "The Film Company",
-        "Hauntu"
-      ],
-      "start": "2026-12-28T20:00",
-      "doors": "19:00",
-      "price": "$15",
-      "url": "https://www.lodgeroomhlp.com/shows/it-came-from-san-diego/",
-      "image": "https://www.lodgeroomhlp.com/wp-content/uploads/2026/11/2026.12.28-The-Little-Richards-web.png",
-      "source_id": "tessera:36430"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "The Heaven",
-      "support": [
-        "Decay",
-        "Little Truck"
-      ],
-      "start": "2026-12-28T20:00",
-      "price": "free",
-      "url": "https://dice.fm/event/6af61169153c1d00011596b8",
-      "image": "https://dice-media.imgix.net/attachments/2026-11-12/ad637b20-cc7d-4f60-8a78-61bcb094c3cc.jpg?rect=0%2C96%2C1080%2C1080",
-      "source_id": "dice:6af61169153c1d00011596b8"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
-      "start": "2026-12-29",
-      "url": "http://roadhouse.permanentrecordsla.com/",
-      "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
-    },
-    {
-      "venue": "The Wiltern",
-      "title": "John Mulaney",
-      "details": "Mister Whatever",
-      "start": "2026-12-29T19:30",
-      "doors": "18:30",
-      "age": "All ages",
-      "url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-29-2026/event/0900652A0E951C1B",
-      "ticket_url": "https://www.ticketmaster.com/john-mulaney-mister-whatever-los-angeles-california-12-29-2026/event/0900652A0E951C1B",
-      "image": "https://s1.ticketm.net/dam/a/b30/ccd9ebe2-c301-4487-bbe4-5bd6be744b30_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv170Z_3GkICPoYh"
-    },
-    {
-      "venue": "Zebulon",
-      "title": "Maybellene Ryder",
-      "support": [
-        "Brookelen",
-        "plus Special Guests"
-      ],
-      "start": "2026-12-29T20:00",
-      "price": "free",
-      "url": "https://dice.fm/event/6b164af28a80c700019f9e36",
-      "image": "https://dice-media.imgix.net/attachments/2026-12-07/f2f1941c-e92d-4330-a0f2-c1214cdf27ad.jpg?rect=0%2C0%2C4320%2C4320",
-      "source_id": "dice:6b164af28a80c700019f9e36"
-    },
-    {
-      "venue": "El Cid",
-      "title": "Poom Poom Tuesday",
-      "start": "2026-12-29T22:00",
-      "price": "$13.65",
-      "url": "https://dice.fm/event/6afcead95eb4140001bfac44",
-      "image": "https://dice-media.imgix.net/attachments/2024-08-24/42e79119-c94a-44f4-a4fa-645945355b86.jpg?rect=0%2C0%2C936%2C936",
-      "source_id": "dice:6afcead95eb4140001bfac44"
-    },
-    {
-      "venue": "Permanent Records Roadhouse",
-      "title": "Record Store and venue open 12-6pm.",
       "start": "2026-12-30",
       "url": "http://roadhouse.permanentrecordsla.com/",
       "image": "http://roadhouse.permanentrecordsla.com/images/recordstoreopen.JPG"
@@ -7642,10 +7453,19 @@
       ],
       "start": "2026-12-31T20:00",
       "doors": "19:00",
-      "price": "$20",
+      "price": "$25",
       "url": "https://www.lodgeroomhlp.com/shows/a-new-years-eve-celebration-with-la-dead-night-allstars/",
       "image": "https://www.lodgeroomhlp.com/wp-content/uploads/2026/11/2026.12.31-LA-Dead-Night-Allstars-web.jpg",
       "source_id": "tessera:36203"
+    },
+    {
+      "venue": "Monty Bar",
+      "title": "LIVING AFTER MIDNIGHT vs TWO MINUTES TO MIDNIGHT",
+      "details": "NEW YEARS EVE WITH BORN FOR BURNING LIVE TRIBUTES TO PRIEST & MAIDEN + BFB VINYL DJs",
+      "start": "2026-12-31T20:00",
+      "price": "$10",
+      "url": "https://montybar.com/",
+      "image": "https://montybar.com/wp-content/uploads/2026/12/MONTY-weekly-2026-52.png"
     },
     {
       "venue": "Permanent Records Roadhouse",
@@ -7694,6 +7514,8 @@
       "venue": "El Cid",
       "title": "NEW YEARS F*CKING EVE",
       "start": "2026-12-31T22:00",
+      "price": "$28.62",
+      "status": "sold_out",
       "url": "https://dice.fm/event/6b0dabe2092d87000125ad94",
       "image": "https://dice-media.imgix.net/attachments/2026-11-30/6244b368-24c5-4357-974d-01a6eb6b8c22.jpg?rect=0%2C687%2C3240%2C3240",
       "source_id": "dice:6b0dabe2092d87000125ad94"
@@ -7746,6 +7568,15 @@
       "source_id": "tm:vv1AaZk4YGkeTXzxi"
     },
     {
+      "venue": "Monty Bar",
+      "title": "ROCK OSCURO",
+      "details": "DANSE MACABRE PRESENTS SPANISH DARK WAVE // POST-PUNK // ROCK EN ESPANOL Y MAS w/ DJ AARON APPLES",
+      "start": "2027-01-01T21:00",
+      "price": "free",
+      "url": "https://montybar.com/",
+      "image": "https://montybar.com/wp-content/uploads/2026/12/MONTY-weekly-2026-52.png"
+    },
+    {
       "venue": "Hollywood Palladium",
       "title": "Azyr",
       "start": "2027-01-02",
@@ -7755,15 +7586,6 @@
       "ticket_url": "https://www.ticketmaster.com/azyr-hollywood-california-01-02-2027/event/090065523DBF1F9B",
       "image": "https://s1.ticketm.net/dam/a/e67/55b943ec-efcc-4fa1-a7f5-810e1c8b9e67_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv1ke8vPfNGAuRsXh"
-    },
-    {
-      "venue": "The Moroccan Lounge",
-      "title": "Red Lotus",
-      "start": "2027-01-02T18:30",
-      "url": "https://www.ticketmaster.com/red-lotus-los-angeles-california-01-02-2027/event/09006587D659836A",
-      "ticket_url": "https://www.ticketmaster.com/red-lotus-los-angeles-california-01-02-2027/event/09006587D659836A",
-      "image": "https://s1.ticketm.net/dam/e/adf/f447b089-7837-43af-97db-426481923adf_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv1AaZkp6Gkdppbun"
     },
     {
       "venue": "The Regent",
@@ -7779,7 +7601,8 @@
       "venue": "Zebulon",
       "title": "A Tribute to David Berman",
       "start": "2027-01-02T19:00",
-      "price": "$20.09",
+      "price": "$22.15",
+      "status": "sold_out",
       "url": "https://dice.fm/event/6b01f9107fa86a000174a311",
       "image": "https://dice-media.imgix.net/attachments/2026-11-21/bf45b33c-fd42-4c9b-9544-972e624cfd31.jpg?rect=15%2C0%2C1140%2C1140",
       "source_id": "dice:6b01f9107fa86a000174a311"
@@ -7814,6 +7637,15 @@
       "ticket_url": "https://www.ticketmaster.com/neurosis-los-angeles-california-01-02-2027/event/09006528A35372AA",
       "image": "https://s1.ticketm.net/dam/a/5be/17d2b26c-8427-4dc5-8d1f-55c7d7a595be_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv1AaZkfIGkeNfM1n"
+    },
+    {
+      "venue": "Monty Bar",
+      "title": "PURGATORY",
+      "details": "DEATHROCK // GOTHIC // INDUSTRIAL w/ JOSE + DJ BEAST",
+      "start": "2027-01-02T21:00",
+      "price": "free",
+      "url": "https://montybar.com/",
+      "image": "https://montybar.com/wp-content/uploads/2026/12/MONTY-weekly-2026-52.png"
     },
     {
       "venue": "El Cid",
@@ -7885,12 +7717,57 @@
     {
       "venue": "The Regent",
       "title": "50 First Jokes LA 2027",
+      "support": [
+        "Alex Hooper",
+        "Andrea Jin",
+        "Aparna Nancherla",
+        "Beth Stelling",
+        "Blair Socci",
+        "Brent Weinbach",
+        "Carmen Christopher",
+        "Chris Estrada",
+        "Chris Fairbanks",
+        "Dulcé Sloan",
+        "Eliza Skinner",
+        "Erica Rhodes",
+        "Greg Barris",
+        "Haley Stiel",
+        "Ify Nwadiwe",
+        "Irene Tu",
+        "James Adomian",
+        "Jared Goldstein",
+        "Johnny Pemberton",
+        "Katherine Blanford",
+        "Langston Kerman",
+        "Laura Peek",
+        "Leslie Liao",
+        "Mandal",
+        "Matt Braunger",
+        "Mo Welch",
+        "Moses Storm",
+        "Moshe Kasher",
+        "Nick Rutherford",
+        "Rachel Scanlon",
+        "Rob Haze",
+        "Ryan O'Flanagan",
+        "Shapel Lacey",
+        "Whitmer Thomas"
+      ],
       "start": "2027-01-03T20:30",
       "doors": "20:00",
       "url": "https://www.ticketmaster.com/50-first-jokes-la-2027-los-angeles-california-01-03-2027/event/09006588E4D1C925",
       "ticket_url": "https://www.ticketmaster.com/50-first-jokes-la-2027-los-angeles-california-01-03-2027/event/09006588E4D1C925",
       "image": "https://s1.ticketm.net/dam/e/cf6/a36c2669-c355-48a9-992f-3dba98577cf6_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv1AaZkpFGkd0Vj0P"
+    },
+    {
+      "venue": "Monty Bar",
+      "title": "BATASTROPHE",
+      "details": "GOTHIK ROCK // DEATHROCK // BATCAVE w/ DJ STEVE SKELETAL",
+      "start": "2027-01-03T21:00",
+      "price": "free",
+      "url": "https://montybar.com/",
+      "image": "https://montybar.com/wp-content/uploads/2026/12/MONTY-weekly-2026-52.png"
     },
     {
       "venue": "El Cid",
@@ -7963,7 +7840,7 @@
       ],
       "start": "2027-01-07T19:00",
       "doors": "18:30",
-      "price": "$15",
+      "price": "$20",
       "url": "https://www.lodgeroomhlp.com/shows/my-veronica/",
       "image": "https://www.lodgeroomhlp.com/wp-content/uploads/2026/12/2027.01.07-MyVeronica-web.png",
       "source_id": "tessera:36638"
@@ -8090,6 +7967,9 @@
     {
       "venue": "The Regent",
       "title": "Peaches Christ Presents SLEEPAWAY CAMP",
+      "support": [
+        "Roz Hernandez"
+      ],
       "details": "The Midnight Mass Experience",
       "start": "2027-01-08T20:00",
       "doors": "19:00",
@@ -8361,12 +8241,13 @@
       "venue": "El Cid",
       "title": "Moon Darling",
       "support": [
-        "Communicant"
+        "Communicant",
+        "King Dream"
       ],
       "start": "2027-01-12T19:00",
       "price": "free",
       "url": "https://dice.fm/event/6b29b343d4332b00019ddaad",
-      "image": "https://dice-media.imgix.net/attachments/2026-12-21/e41ea416-651e-4c57-aed3-9675fd9d48c1.jpg?rect=0%2C317%2C3429%2C3429",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-29/1817149b-5278-4b66-aa37-71b760d262a2.jpg?rect=0%2C692%2C3392%2C3392",
       "source_id": "dice:6b29b343d4332b00019ddaad"
     },
     {
@@ -8490,6 +8371,16 @@
       "ticket_url": "https://www.ticketweb.com/event/keeli-jordan-live-at-the-troubadour-tickets/15138863",
       "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:rZ7HnEZ1A47z-N"
+    },
+    {
+      "venue": "Troubadour",
+      "title": "Temp.Est LIVE at The Troubadour (Los Angeles)",
+      "start": "2027-01-14T19:30",
+      "price": "$20.06",
+      "url": "https://www.ticketweb.com/event/tempest-live-at-the-troubadour-troubadour-tickets/15141433",
+      "ticket_url": "https://www.ticketweb.com/event/tempest-live-at-the-troubadour-troubadour-tickets/15141433",
+      "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_LANDSCAPE_16_9.jpg",
+      "source_id": "tm:rZ7HnEZ1A4Av8S"
     },
     {
       "venue": "The Echo",
@@ -8962,6 +8853,19 @@
       "source_id": "tm:Z7r9jZ1AA76P3"
     },
     {
+      "venue": "Zebulon",
+      "title": "Dave Harrington",
+      "support": [
+        "Jay Bellerose & Billy Mohler",
+        "DJ Uncle Power"
+      ],
+      "start": "2027-01-20T19:00",
+      "price": "free",
+      "url": "https://dice.fm/event/6b3194e5d87d860001271a55",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-27/b4eec768-c191-4da9-a184-66581e0b01b2.jpg?rect=0%2C135%2C1080%2C1080",
+      "source_id": "dice:6b3194e5d87d860001271a55"
+    },
+    {
       "venue": "Hollywood Palladium",
       "title": "fakemink",
       "details": "a Terrible Beauty. - The Tour. part 2",
@@ -9151,6 +9055,15 @@
       "source_id": "dice:6ace602858973b00017fb289"
     },
     {
+      "venue": "Zebulon",
+      "title": "Kora Puckett Record Release",
+      "start": "2027-01-22T19:00",
+      "price": "free",
+      "url": "https://dice.fm/event/6b29f50d61a88700010058bb",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-22/f70f9b3d-5629-4b00-ab5c-b6d3ffd82565.jpg?rect=0%2C271%2C2700%2C2700",
+      "source_id": "dice:6b29f50d61a88700010058bb"
+    },
+    {
       "venue": "Troubadour",
       "title": "Fine Print LIVE at The Troubadour (Los Angeles)",
       "start": "2027-01-22T19:30",
@@ -9264,6 +9177,16 @@
       "source_id": "dice:6b11fb5ebc7c930001d5184a"
     },
     {
+      "venue": "Zebulon",
+      "title": "WE ARE YOUNG",
+      "details": "2010s PARTY",
+      "start": "2027-01-22T22:00",
+      "price": "free",
+      "url": "https://dice.fm/event/6b0f0e6802d4190001f39b18",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-01/51f01a7b-17c3-4fcf-953c-43f2dc1a487c.jpg?rect=0%2C68%2C3000%2C3000",
+      "source_id": "dice:6b0f0e6802d4190001f39b18"
+    },
+    {
       "venue": "Hollywood Palladium",
       "title": "ALLEYCVT",
       "support": [
@@ -9287,6 +9210,15 @@
       "ticket_url": "https://www.ticketmaster.com/starwolf-los-angeles-california-01-23-2027/event/0900655DC6EEC94B",
       "image": "https://s1.ticketm.net/dam/e/061/5e3c953e-e671-4cdc-b24a-473c4af46061_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv170Z_4GkMkDiP5"
+    },
+    {
+      "venue": "Zebulon",
+      "title": "Joshua Idehen",
+      "start": "2027-01-23T19:00",
+      "price": "$29.15",
+      "url": "https://dice.fm/event/6aa11850e446720001089128",
+      "image": "https://dice-media.imgix.net/attachments/2026-09-09/ef915527-e235-42e8-8045-0ee425f11f7d.jpg?rect=0%2C700%2C5089%2C5089",
+      "source_id": "dice:6aa11850e446720001089128"
     },
     {
       "venue": "Lodge Room",
@@ -9387,6 +9319,15 @@
       "source_id": "dice:6b244200e2ac7200015cf789"
     },
     {
+      "venue": "Zebulon",
+      "title": "Paradise 54 Free Dance Party with Terry Light & Shana Sarett",
+      "start": "2027-01-23T22:00",
+      "price": "free",
+      "url": "https://dice.fm/event/6b1d0494ac71570001b513cf",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-18/02ff4735-e5c3-4137-8ef4-c3444ca7718d.jpg?rect=0%2C0%2C2512%2C2512",
+      "source_id": "dice:6b1d0494ac71570001b513cf"
+    },
+    {
       "venue": "Lodge Room",
       "title": "The Rock and Roll Playhouse Plays Music of Talking Heads + More for Kids",
       "start": "2027-01-24T11:30",
@@ -9442,6 +9383,20 @@
       "source_id": "tessera:35708"
     },
     {
+      "venue": "Zebulon",
+      "title": "Anastasia Coope",
+      "support": [
+        "Syko Friend",
+        "Sun Araw",
+        "DJ Brian Foote"
+      ],
+      "start": "2027-01-25T19:00",
+      "price": "free",
+      "url": "https://dice.fm/event/6b165a7c9a755f00013f981b",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-07/048ca3a9-9cd2-4697-a6e0-17fc4766481e.jpg?rect=0%2C55%2C2066%2C2066",
+      "source_id": "dice:6b165a7c9a755f00013f981b"
+    },
+    {
       "venue": "The Moroccan Lounge",
       "title": "Madeline Edwards",
       "start": "2027-01-26T18:30",
@@ -9458,6 +9413,15 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeprF",
       "image": "https://s1.ticketm.net/dam/a/9ad/5fc63b9b-a027-4aad-8abe-8c93898149ad_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:Z7r9jZ1AAeprF"
+    },
+    {
+      "venue": "Zebulon",
+      "title": "The Renaissance Room",
+      "start": "2027-01-26T19:00",
+      "price": "$56.40",
+      "url": "https://dice.fm/event/6b3445fd87889a0001ef3219",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-29/ae56c0b6-a294-443b-aeaf-e33bf1c1f0bb.jpg?rect=0%2C94%2C2160%2C2160",
+      "source_id": "dice:6b3445fd87889a0001ef3219"
     },
     {
       "venue": "The Echo",
@@ -9519,6 +9483,18 @@
       "ticket_url": "https://www.ticketmaster.com/ruth-b-peace-to-make-tour-los-angeles-california-01-27-2027/event/09006514DE0AD859",
       "image": "https://s1.ticketm.net/dam/a/76a/deacd111-4055-4722-9f53-ce830be5e76a_566811_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv1AaZkffGkdrec-_"
+    },
+    {
+      "venue": "The Regent",
+      "title": "A Tribute to Bootsy Collins & Bill Laswell",
+      "details": "Kentyah & Norwood Present",
+      "start": "2027-01-27T20:00",
+      "doors": "19:00",
+      "age": "18+",
+      "url": "https://www.ticketmaster.com/kentyah-norwood-present-a-tribute-to-los-angeles-california-01-27-2027/event/0900659EBD266C1E",
+      "ticket_url": "https://www.ticketmaster.com/kentyah-norwood-present-a-tribute-to-los-angeles-california-01-27-2027/event/0900659EBD266C1E",
+      "image": "https://s1.ticketm.net/dam/a/810/c9ad0f3c-be81-439b-b878-9447f03ff810_383461_RETINA_LANDSCAPE_16_9.jpg",
+      "source_id": "tm:vv170Z__GkBWaJYr"
     },
     {
       "venue": "Permanent Records Roadhouse",
@@ -9661,6 +9637,14 @@
       "ticket_url": "https://www.ticketmaster.com/not-a-toy-los-angeles-california-01-29-2027/event/0900654DE53BE899",
       "image": "https://s1.ticketm.net/dam/e/d38/80761afa-25a8-446e-bcce-dad32cc90d38_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv170Z_fGkMPCXx_"
+    },
+    {
+      "venue": "El Cid",
+      "title": "Club Cielo",
+      "start": "2027-01-29T22:00",
+      "url": "https://dice.fm/event/6b3580aad92bd10001b4596a",
+      "image": "https://dice-media.imgix.net/attachments/2026-12-30/de2a9a76-2d56-455b-9c07-bb7681c3e7ee.jpg?rect=0%2C0%2C1600%2C1600",
+      "source_id": "dice:6b3580aad92bd10001b4596a"
     },
     {
       "venue": "Hollywood Palladium",
@@ -9945,6 +9929,16 @@
       "source_id": "tm:Z7r9jZ1AAAV0t"
     },
     {
+      "venue": "El Cid",
+      "title": "BAILEYRP On Tour",
+      "details": "Minty Boi Presents",
+      "start": "2027-02-04T18:00",
+      "price": "$26.96",
+      "url": "https://dice.fm/event/6afc09fe1d61400001000f6d",
+      "image": "https://dice-media.imgix.net/attachments/2026-11-18/9bb2be46-5472-4a29-ac8d-18af47332e8b.jpg?rect=0%2C0%2C4860%2C4860",
+      "source_id": "dice:6afc09fe1d61400001000f6d"
+    },
+    {
       "venue": "The Vermont",
       "title": "EVNNE FAN-CONCERT [ONE TAKE] IN NORTH AMERICA",
       "start": "2027-02-04T18:30",
@@ -10028,6 +10022,16 @@
       "ticket_url": "https://www.ticketmaster.com/dark-star-orchestra-los-angeles-california-02-04-2027/event/09006538CB18EB80",
       "image": "https://s1.ticketm.net/dam/a/8d5/ee5c2283-760d-4183-9bc1-3bd0f79708d5_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv1AaZkfzGkd5kCmZ"
+    },
+    {
+      "venue": "El Cid",
+      "title": "sunflwr in Los Angeles",
+      "details": "Minty Boi Presents",
+      "start": "2027-02-04T22:00",
+      "price": "$23.14",
+      "url": "https://dice.fm/event/6af27970dc27ff0001d8c2ee",
+      "image": "https://dice-media.imgix.net/attachments/2026-11-11/8e364e5e-09c1-4e69-989e-6f74b49f89bc.jpg?rect=0%2C788%2C3149%2C3149",
+      "source_id": "dice:6af27970dc27ff0001d8c2ee"
     },
     {
       "venue": "Permanent Records Roadhouse",
@@ -10219,6 +10223,15 @@
       "ticket_url": "https://www.ticketmaster.com/blue-october-los-angeles-california-02-07-2027/event/090064A7A82DC699",
       "image": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vvG10Z_1rI5jQ_"
+    },
+    {
+      "venue": "The Moroccan Lounge",
+      "title": "lilbubblegum",
+      "start": "2027-02-09T18:30",
+      "url": "https://www.ticketmaster.com/lilbubblegum-los-angeles-california-02-09-2027/event/0900659AA68B6AE1",
+      "ticket_url": "https://www.ticketmaster.com/lilbubblegum-los-angeles-california-02-09-2027/event/0900659AA68B6AE1",
+      "image": "https://s1.ticketm.net/dam/e/563/66093ec5-4464-460c-af83-67fbc9f6d563_RETINA_LANDSCAPE_16_9.jpg",
+      "source_id": "tm:vv170Z__GknJxUl-"
     },
     {
       "venue": "Hollywood Palladium",
@@ -11732,6 +11745,17 @@
       "source_id": "tm:vv1AaZkpoGkdkph2h"
     },
     {
+      "venue": "The Moroccan Lounge",
+      "title": "Emo Karaoke",
+      "details": "Karaoke Time Machines Presents",
+      "start": "2027-03-05T21:30",
+      "age": "21+",
+      "url": "https://www.ticketmaster.com/karaoke-time-machines-presents-emo-karaoke-los-angeles-california-03-05-2027/event/09006578C533865A",
+      "ticket_url": "https://www.ticketmaster.com/karaoke-time-machines-presents-emo-karaoke-los-angeles-california-03-05-2027/event/09006578C533865A",
+      "image": "https://s1.ticketm.net/dam/e/ec6/c7ff76e1-2096-404d-9ed4-6ef42d4cbec6_RETINA_LANDSCAPE_16_9.jpg",
+      "source_id": "tm:vv1AaZk4zGkdAGz_Q"
+    },
+    {
       "venue": "The Wiltern",
       "title": "CURRENTS",
       "support": [
@@ -11756,6 +11780,22 @@
       "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7vvA",
       "image": "https://s1.ticketm.net/dam/a/c22/f796d218-3567-4a4c-8703-4c73d7bccc22_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:Z7r9jZ1AA7vvA"
+    },
+    {
+      "venue": "Lodge Room",
+      "title": "Love Light",
+      "support": [
+        "Cubensis",
+        "Shaky Feelin’",
+        "The Great Divide"
+      ],
+      "details": "A Benefit for the Rex Foundation",
+      "start": "2027-03-06T19:30",
+      "doors": "18:30",
+      "price": "$50",
+      "url": "https://www.lodgeroomhlp.com/shows/love-light-a-benefit-for-the-rex-foundation/",
+      "image": "https://www.lodgeroomhlp.com/wp-content/uploads/2026/12/2027.03.06-Rex-Foundation-web.jpg",
+      "source_id": "tessera:36795"
     },
     {
       "venue": "The Glass House",
@@ -12053,17 +12093,6 @@
       "ticket_url": "https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-los-angeles-california-03-13-2027/event/0900650CE6791399",
       "image": "https://s1.ticketm.net/dam/a/56d/9638c963-033e-415a-a69b-754e19edb56d_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv170Z_8GkSJroC_"
-    },
-    {
-      "venue": "The Moroccan Lounge",
-      "title": "Emo Karaoke",
-      "details": "Karaoke Time Machines Presents",
-      "start": "2027-03-13T21:30",
-      "age": "21+",
-      "url": "https://www.ticketmaster.com/karaoke-time-machines-presents-emo-karaoke-los-angeles-california-03-13-2027/event/09006578C533865A",
-      "ticket_url": "https://www.ticketmaster.com/karaoke-time-machines-presents-emo-karaoke-los-angeles-california-03-13-2027/event/09006578C533865A",
-      "image": "https://s1.ticketm.net/dam/e/ec6/c7ff76e1-2096-404d-9ed4-6ef42d4cbec6_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:vv1AaZk4zGkdAGz_Q"
     },
     {
       "venue": "Hollywood Palladium",
@@ -15461,17 +15490,6 @@
       "ticket_url": "https://www.ticketmaster.com/jimmy-carr-killing-jokes-los-angeles-california-11-10-2027/event/0900654EC5F5BEED",
       "image": "https://s1.ticketm.net/dam/a/2b4/abe8d6ee-4d3e-443c-944c-24aef8dfb2b4_RETINA_LANDSCAPE_16_9.jpg",
       "source_id": "tm:vv170Z_fGkDAWhDc"
-    },
-    {
-      "venue": "Troubadour",
-      "title": "Luis Coronel & Kevin Ortiz",
-      "details": "NUESTRA HISTORIA TOUR in Los Angeles",
-      "start": "2030-01-01T20:00",
-      "price": "$41.97–171.75",
-      "url": "https://www.ticketweb.com/event/luis-coronel-kevin-ortiz-troubadour-tickets/15054733",
-      "ticket_url": "https://www.ticketweb.com/event/luis-coronel-kevin-ortiz-troubadour-tickets/15054733",
-      "image": "https://s1.ticketm.net/dam/a/bc3/29c2b610-a738-484b-8656-b25dfae38bc3_1237131_RETINA_LANDSCAPE_16_9.jpg",
-      "source_id": "tm:rZ7HnEZ1A4vfjS"
     }
   ]
 }
